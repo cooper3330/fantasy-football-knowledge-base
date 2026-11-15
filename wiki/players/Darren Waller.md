@@ -23,9 +23,13 @@ tags: [player]
 - 2026-09-22 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-09-22]]): Waller scored twice against Atlanta, first off a Jalen Coker catch setting up the score, then again later in the game as Carolina pulled away.
 - 2026-09-25 — According to Cousin Josh (untracked co-host) ([[Harris Fantasy Football Podcast - 2026-09-25]]): Waller is tied for TE8 through two weeks as part of Carolina's surprise start, though Josh caveated it 'just happened to score two TDs' and grouped it with the rest of the Panthers' unproven hot start that the hosts aren't ready to fully believe in yet.
 - 2026-10-26 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-26]]): Waller caught Carolina's only real explosive play of the day, a long touchdown that briefly cut Tampa Bay's lead, in an otherwise lost 43-6 game for the Panthers.
+- 2026-11-09 — According to [[Matt Waldman]] ([[Matt Waldman's RSP Cast - 2026-11-09]]) [Dynasty]: Waller's 8-catch, 90-yard, 1-TD line on 10 targets vs. Denver came in a Kenny Golladay/Chase Claypool-style usage pattern -- lined up inside against a nickel or weaker matchup where he's 'bigger, stronger, faster' and wins on in-breaking slants and posts, including a high-pointed touchdown over a linebacker. Waldman credited Bryce Young's precision for setting up most of those throws, and said that despite only recently returning from retirement, 'he could play another two to three years' as long as the offense doesn't ask him to be the lead receiver -- 'he can be a man in this offense' in a complementary role, not as the alpha. Related: [[Claypool-Galladay Production Privilege]].
+- 2026-11-10 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-10]]): Waller erupted for 8 catches, 90 yards and a touchdown against Denver, including a high-pointed grab on an over route Harris calls a great catch (though he rates Waller's teammate Darren... he compares it just below [[Brock Bowers]]'s similar grab that same week). But Harris is wary of trusting it going forward, noting Waller 'has mostly pulled the disappearing act anytime he's scored or done anything -- the next week he does nothing,' and wonders aloud why Carolina doesn't feature him more given how effective he was on the third-quarter drives that flipped the game. Filed as a boom-or-bust, unreliable-week-to-week tight end note rather than a trust signal.
 
 ## Related Concepts
 - [[Waiver Wire Archetypes and Organizational Support]]
 - [[Tight End Value in Condensed Formations]]
 - [[Tight End as Number One Read]]
+- [[Volatile Splash Receivers vs Metronome Consistency]]
+- [[Claypool-Galladay Production Privilege]]
 

@@ -87,6 +87,7 @@ tags: [player]
 - 2026-10-06 — According to Chris Harris ([[Harris Fantasy Football Podcast - 2026-10-06]]) [Redraft (Standard)]: Brock Bowers was held to 5 catches for 66 yards against the Raiders until an emergency fourth-down scramble touchdown from Kirk Cousins bailed out the stat line. Harris relayed that the CBS broadcast crew implied they'd been told Bowers's knee 'was not right' coming off his big Week 4 game, noting the Raiders threw to their other tight ends far more than expected even though Bowers wasn't pulled from many snaps -- 'not wonderful to know... that coaches are telling broadcasters that Bowers's knee still doesn't feel good.'
 - 2026-10-12 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-12]]): Bowers was 'the only thing that had worked all day' for Las Vegas in a blowout loss, making a crazy over-the-head hands catch against tight man coverage (aided by a defensive-interference call on Michael Mayer) to tie the game early, and continued saving third downs for the Raiders in the first half before New England pulled away.
 - 2026-10-19 — According to Chris Harris ([[Harris Fantasy Football Podcast - 2026-10-19]]): Bowers still came up with a few important catches in the second half against a Buffalo defense that couldn't cover tight ends, even though Harris said [[Michael Mayer]] actually outproduced him on the day.
+- 2026-11-13 — According to Cousin Josh (not a tracked expert) and [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-13]]): Josh calls Bowers clearly the TE1 and an 'ultra talent' whose own ability isn't really in question, ranking him 29th rest-of-season, but says the pivotal question is entirely about rookie QB [[Fernando Mendoza]] -- Josh has had Bowers and [[Trey McBride]] ranked back-to-back all season, and [[Gardner Minshew]]'s injury (with [[Kyler Murray]] out) dropped McBride about 10 spots in his own rankings as a cautionary parallel. Josh wonders whether Bowers can be bought now at '85 cents on the dollar' before Mendoza proves himself, warning that one good Mendoza game could close that window and push Bowers toward 40th instead of 30th in his ranks. Harris agrees the conversation is really about the quarterback rather than Bowers' talent, and says he finds it more of an interesting trade-market observation than something immediately actionable. [Dynasty]
 
 ## Related Concepts
 - [[Dynasty]]
@@ -116,3 +117,5 @@ tags: [player]
 - [[Ashton Jeanty]]
 - [[Twelve Personnel Rise and Slot Receiver Playing Time]]
 - [[Sunday Morning Insider Reports and Fantasy Noise]]
+- [[Fantasy Quarterback Value vs NFL Quarterback Quality]]
+- [[Buy-Low Windows and Panic Sells]]

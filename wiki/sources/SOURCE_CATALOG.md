@@ -681,6 +681,14 @@ Once ingested, each episode also gets a summary page in `wiki/sources/`.
 | 2026-11-05 | [[Matt Harmon]] | Trade Deadline Headlines - BTJ Rumors, Aiyuk BACK? & Week 9 Best/Worst Matchups! | [[Reception Perception The Show - 2026-11-05]] |
 | 2026-11-05 | [[Chris Harris]] | Week 9 Lineup Decisions & Snark & Mixtape & More! | [[Harris Fantasy Football Podcast - 2026-11-05]] |
 | 2026-11-06 | [[Chris Harris]] | Biggest Surprises Of 2026 So Far & Week 9 Injuries | [[Harris Fantasy Football Podcast - 2026-11-06]] |
+| 2026-11-09 | [[Chris Harris]] | Week 9 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-09]] |
+| 2026-11-09 | [[Matt Waldman]] | Feel It or F**k It 11.9.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-11-09]] |
+| 2026-11-10 | [[Matt Harmon]] | How to Win With 5 Turnovers, Love to See it in Houston & Unstoppable WR Tandems | [[Reception Perception The Show - 2026-11-10]] |
+| 2026-11-10 | [[Chris Harris]] | Week 10 Waivers & More W9 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-10]] |
+| 2026-11-12 | [[Chris Harris]] | Week 10 Lineup Decisions & Carnell Tate Film Futures | [[Harris Fantasy Football Podcast - 2026-11-12]] |
+| 2026-11-12 | [[Matt Harmon]] | Why Did the Rams Do NOTHING?! + Chiefs & 49ers Load Up and the Minnesota Savior | [[Reception Perception The Show - 2026-11-12]] |
+| 2026-11-13 | [[Chris Harris]] | Five Pivotal Players For The Rest Of 2026 | [[Harris Fantasy Football Podcast - 2026-11-13]] |
+| 2026-11-13 | [[Matt Waldman]] | Brian Thomas, Bryce Young, Tank Dell, and Josh Downs: Going Deep with Brandon Angelo | [[Matt Waldman's RSP Cast - 2026-11-13]] |
 
 <!-- Claude: append a row per ingested episode as you process it:
      | date | expert | episode | summary page |

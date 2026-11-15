@@ -70,6 +70,7 @@ tags: [player]
 - 2026-10-20 — According to [[Matt Harmon]] ([[Reception Perception The Show - 2026-10-20]]): in [[Tanner McKee]]'s first start, [[DeVonta Smith]] immediately became the clear top target, posting a 41% targets-per-route rate as a pure outside receiver -- Harmon's framing: a new backup quarterback who 'knows immediately where his bread is buttered.'
 - 2026-10-22 — According to [[Matt Waldman]] ([[Matt Waldman's RSP Cast - 2026-10-22 (Going Deep Eagles & 2027 QB Class)]]) [Dynasty]: Waldman lists Smith among his three highest-ever graded receiver prospects since 2019, alongside [[Jeremiah Smith]] and [[Ja'Marr Chase]].
 - 2026-10-26 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-26]]): Smith will again be out for Philadelphia's Monday-night game at Dallas with the hamstring injury Harris said is 'destroying his season.'
+- 2026-11-09 — According to [[Matt Harmon]] ([[Harris Fantasy Football Podcast - 2026-11-09]]): DeVonta Smith missed the Giants game with a hamstring issue, but Harmon says the game is a stock-up for him by proxy -- an unproven depth receiver thrust into heavy involvement, plus the overall lack of a reliable boundary target with Joe Milton at quarterback, make clear how much Philadelphia needs Smith back. Harmon doesn't expect him to miss the rest of the season given the nature of the injury.
 
 
 ## Related Concepts

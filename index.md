@@ -60,27 +60,27 @@ for the chronological record of ingests, queries, and lints.
 - [[Patrick Mahomes]] — QB, KC — Harris/Behrens rank Mahomes only QB12-13, wary of hyped 'ahead of schedule' recovery reports
 - [[Jalen Hurts]] — QB, PHI — out for the season (injury); no real contract out through 2027, no-trade clause intact
 - [[Brock Purdy]] — QB, SF — reinstalled as starter; Waldman rates him clearly above Mac Jones on arm, anticipation and mobility
-- [[Kyler Murray]] — QB, MIN -- Harmon's charting: clear outlier avoiding core intermediate/breaking routes; benched for Carson Wentz
+- [[Kyler Murray]] — QB, MIN — benched; analyst blames refusal to climb pocket for wearing down OL and receivers
 - [[Drew Lock]] — QB, SEA — thrust into starting duty after Darnold's hip injury; shaky then clutch late in Week 1 win
 - [[Gardner Minshew]] — QB, ARI -- Bob Harris: thrives in chaos relieving Jacoby Brissett down 17-3, but shaky with a structured game plan
 - [[Anthony Richardson]] — QB, free agent-in-waiting — Waldman still rosters him dynasty-wide, bets on a bounce-back elsewhere
 - [[Joe Flacco]] — QB, CIN — brutal outing, pick-six; Harris expects Joe Burrow to reclaim the job Thursday vs Ravens
 - [[Jordan Love]] — QB, GB -- back to top-10 form behind improved O-line; Harris/Doherty worry Josh Jacobs's return tempts LaFleur back to run-heavy mode
 - [[Dak Prescott]] — QB, DAL — Koh predicts 5,000 passing yards; Harmon counters with a Cowboys Super Bowl and Dak MVP pick instead
-- [[Bryce Young]] — QB, CAR -- Waldman: O-line pressure and drops to blame, not the knee; too early to bench or sell
+- [[Bryce Young]] — QB, CAR -- Waldman calls Young underrated, 'makes plays' that shouldn't translate from Bama but do; needs one elite WR
 - [[Michael Penix Jr.]] — QB, ATL -- still unplayable for fantasy; rib injury and leverage-reading issues persist, but unlocks London/Pitts upside
 - [[Tua Tagovailoa]] — QB, now ATL — Brown calls tape 'absolutely awful,' fears a permanent decline, not just a scheme fit issue
 - [[Drake Maye]] — QB, NE — 'not yet' a fraud per Waldman; receiving talent and picks still the issue
 - [[Bo Nix]] — QB, DEN — season-long disappointment per Waldman; blames OC Davis Webb and O-line, not a QB1 so far
 - [[Caleb Williams]] — QB, CHI -- Harris now trusts Chicago's offense over any other in the league behind Williams
 - [[Jayden Daniels]] — QB, WAS — arm/elbow brace, uncertain Week 4 status in London; Harris won't rank him normally if mobility is limited
-- [[J.J. McCarthy]] — QB, NYG — surprisingly strong early Giants starts; 'dangerous backup' profile, excellent clean pocket, poor under pressure.
+- [[J.J. McCarthy]] — QB, NYG -- trusted more than expected but skips progressions, leans on first read; bust risk vs. sharper defenses.
 - [[Spencer Rattler]] — QB, NO — benched mid-3rd quarter after INT/fumble/overthrow; Tyler Shough now starter
 - [[Tanner Mordecai]] — QB, Wisconsin prospect (SMU/Oklahoma transfer) — rocky transfer-year tape, rebounded late vs. LSU; Waldman's grade is future backup of value, not a starter *(2024 pre-draft takes, stale)*
 - [[Jack Plummer]] — QB, Louisville prospect — accuracy is the whole story per Waldman: "if he had the accuracy, he would probably be a top-five quarterback in this class" *(2024 pre-draft takes, stale)*
 - [[Joe Milton III]] — QB, DAL — Waldman/Kluge both sour: big arm, no touch or processing; superflex emergency only (2025 takes)
 - [[Desmond Ridder]] — QB, ARI — traded from Atlanta for Rondale Moore after Falcons signed Kirk Cousins
-- [[Kirk Cousins]] — QB, LV -- 300-yard, 2-TD 4th-quarter outburst vs. Buffalo's bad secondary; Harris calls it an outlier, not the new baseline
+- [[Kirk Cousins]] — QB, MIN — returns as starter over benched Kyler Murray; reunited with O'Connell, reignites Justin Jefferson
 - [[Daniel Jones]] — QB, IND — career-low 59.6% completion, game-sealing INT vs. MIN blitz; reopens Richardson question
 - [[Ryan Tannehill]] — QB, TEN — speculative Pittsburgh reunion with former OC Arthur Smith; projected as a Joe-Flacco-style veteran room presence, not a starter bet *(2024 takes, stale)*
 - [[Aaron Rodgers]] — QB, PIT (pending UFA) -- Harmon says a McCarthy-Rodgers reunion 'is not tenable' after Rodgers was unplayable ~98% of 2025
@@ -122,7 +122,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Marcus Mariota]] — QB, WAS -- left with a lower-leg injury on a sack; third-stringer Kaliakmanis struggled in relief
 - [[Aidan Chiles]] — QB, Michigan State — dual-threat under Jonathan Smith; Waldman's preseason downgrade was situation-based, Marsh fixes it (2024 takes, stale)
 - [[Tommy DeVito]] — QB, NYG — named starter over Drew Lock; anticipatory thrower, Rich Gannon-esque, limited vertically (2024 takes, stale)
-- [[Shedeur Sanders]] — QB, CLE -- co-hosts predict he takes over from Watson mid-Week 3 (vs CAR) after preseason evaluation game
+- [[Shedeur Sanders]] — QB, CLE -- Waldman: showed real decision-making maturity vs. Saints, outscored Goff; still Browns' best long-term QB bet
 - [[Will Howard]] — QB, PIT — Kinnan (guest): Mason Rudolph comp not Josh Allen; Jekyll-and-Hyde playoff sample, average velocity, high-floor backup
 - [[Kyle McCord]] — QB, Syracuse (2025 pre-draft) — doubles down on bad leverage reads; higher starter ceiling than Brosmer, far lower floor
 - [[Jackson Dart]] — QB, NYG — not being truly developed per Angelo; JJ McCarthy trade is injury/health insurance, not a QB1 threat yet
@@ -155,9 +155,9 @@ for the chronological record of ingests, queries, and lints.
 - [[Diego Pavia]] — QB, BAL -- Waldman's top-5 QB grade in the class despite an incentive-only, behavior-contingent deal
 - [[Joe Fagnano]] — QB, BAL -- next man up after Jackson (thumb surgery) and Huntley (turf toe); Ravens reportedly exploring outside options
 - [[Brendan Soresby]] — QB, prospect — Waldman's dynasty buy target; comps him to a young Jay Cutler, worth a 2nd-round pick or heavy FAAB
-- [[Jaden Daniels]] — QB, WAS -- Harris/Pianowski both have him QB11-13, grouped with streamers; lost rookie-year magic, no weapons
+- [[Jaden Daniels]] — QB, WAS -- looks diminished post-injury, compared to a better Tyler Huntley; zero completions past 20 air yards.
 - [[Cooper Rush]] — QB, ATL — benched after multiple turnovers; Harris says he 'will never play again' as Falcons starter
-- [[Carson Wentz]] — QB, MIN -- Harmon's charting: throws Vikings' core intermediate/breaking routes far more, far better than Kyler Murray did
+- [[Carson Wentz]] — QB, MIN — catastrophic relief start vs BUF; Harris says 'cannot use ever again'
 - [[Case Keenum]] — QB, CHI — 38yo journeyman threw 3 TD in relief of injured Caleb Williams; Harmon expects him to keep starting for now
 - [[Michael Penix Jr]] — QB, ATL — offense surged 32nd/26th to 1st/2nd (Harmon's metric) since he took over; Koz: small-sample, soft matchups
 - [[Tanner McKee]] — QB, PHI — new starter after Hurts' season-ending injury; graded a functional, downfield-capable backup
@@ -166,7 +166,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Drew Mestemaker]] — QB prospect, Oklahoma State — Angelo's new #1 in a thin 2027 class; Cam Ward-level arm, better decisions
 - [[Trinidad Chambliss]] — QB prospect — Angelo's favorite CFB watch; top-5 talent he expects underdrafted on age/size concerns
 - [[C.J. Carr]] — QB prospect, Notre Dame — new page; Angelo calls him 'good' but not top-tier in a thin 2027 class
-- [[JJ McCarthy]] — QB, NYG — thriving post-Minnesota; Harmon credits Giants' route combos (Nabers/Likely) for one clear read
+- [[JJ McCarthy]] — QB, NYG — top-15/20 streamer; flashes outpace box score; Weeks 16-17 eyed for playoffs
 - [[Jaxson Dart]] — QB, NYG -- eye-opening spot start vs. Texans; Harris still fascinated but calls the QB1 job unsettled
 
 ### Running Backs
@@ -181,12 +181,12 @@ for the chronological record of ingests, queries, and lints.
 - [[Derrick Henry]] — RB, BAL -- downgraded after wildcat-gimmick Thursday loss (17 touches, 57 yards) with Fagnano at QB
 - [[Joe Mixon]] — RB, HOU — Harris/Gretsch expect Mixon gone; leaks suggest Texans-driven, may be career-threatening injury
 - [[Alvin Kamara]] — RB, NO -- flashed a vintage TD run but left banged up/back issue, severity unclear entering Week 7
-- [[Breece Hall]] — RB, NYJ -- returns vs. KC into muddled timeshare after Braylon Allen's strong fill-in stretch
+- [[Breece Hall]] — RB, NYJ -- reclaimed 60% of carries, broke 4 tackles vs. Patriots; Braylon Allen platoon risk still live.
 - [[Nick Chubb]] — RB, retired — Waldman: Chubb is Hall of Fame-worthy on tape, likely needs a veterans committee path over HOF voter bias.
 - [[David Montgomery]] — RB, HOU — groin injury expected to cost multiple weeks; Woody Marks set to take over the lead role.
 - [[Isiah Pacheco]] — RB, KC — buried behind Kareem Hunt (21-38 snap split); Harmon says he's given nothing all year post-injury
-- [[Kyren Williams]] — RB, LAR — risk ticked up to 3-4/10 on Blake Corum's growing role; both hosts still rank him well above ADP
-- [[Kenneth Walker III]] — RB, SEA -- Harris: 'fantasy MVP to this point,' drawing Barry Sanders/Emmitt Smith comps after a 76-yard run
+- [[Kyren Williams]] — RB, LAR -- Harris lowered to 16 overall; Rams forced to run due to WR injuries but downside range huge.
+- [[Kenneth Walker III]] — RB, SEA — nearly 150 scrimmage yards, 2 receiving TDs + goal-line rush TD vs KC; early-season form reaffirmed.
 - [[Raheem Mostert]] — RB, LV — Waldman buys a real split behind Jeanty; Harris doesn't believe Carroll. Both like RB69 price (2025 takes)
 - [[James Connor]] — RB, ARI — Harris/Gretsch expect Cardinals to cut Connor; Trey Benson's own injury history complicates succession
 - [[Aaron Jones]] — RB, MIN — 100+ yard game (first since 2024) despite a scare; both hosts rank him top 20-24 if healthy for Wk 3
@@ -197,12 +197,12 @@ for the chronological record of ingests, queries, and lints.
 - [[Tony Pollard]] — RB, TEN — Harris reverses course, trusts him rest of way; trade buzz persists (~3rd-rounder).
 - [[Michael Carter]] — RB, ARI — Harris's No. 1 waiver add; pass-catching role gives PPR floor even in a run-funneled offense
 - [[Austin Ekeler]] — RB, WAS — outplayed Croskey-Merritt filling in for injured Rashad White; Waldman favors him as the better short-term option.
-- [[Josh Jacobs]] — RB, GB -- season debut after suspension: 35 snaps to Lloyd's 22, scored; workload expected to keep rising.
+- [[Josh Jacobs]] — RB, GB — fractured a finger vs NE in Q1; reports suggest he could play through it, status murky.
 - [[Najee Harris]] — RB, NYG -- change-of-pace/short-yardage role behind Skattebo; fumbled, doghouse risk per Harris
 - [[Jaylen Warren]] — RB, PIT — projected into the lead role after Dowdle's toe injury sidelined him for good
 - [[Jordan Mason]] — RB, MIN — value hinges on Aaron Jones' Thursday-night status; Harris downgrades but keeps him startable
 - [[Elijah Mitchell]] — RB, FA -- released by New England; injury history cited as the likely driver
-- [[Tyler Allgeier]] — RB, ARI — presumed Week 1 starter/lead back after Love's ankle injury, Conner's IR stint, and Benson's season-ending injury
+- [[Tyler Allgeier]] — RB, ATL — recommended sit vs. tougher Rams front after Garrett's return; volume-vs.-talent tension
 - [[Blake Corum]] — RB, LAR -- Josh calls him the league's top pure handcuff; Harris agrees price is fair
 - [[De'Von Achane]] — RB, MIA — torn ACL, season over; backfield committee capped by scheme per Waldman
 - [[Braelon Allen]] — RB, NYJ — Harris's James Conner comp solidifying after a strong game; price ($5,700 DFS) hasn't caught up
@@ -225,7 +225,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Jaylen Wright]] — RB, MIA -- Harris's #1 Week 4 waiver add over Gordon after Achane's injury, but dealing with stinger/foot.
 - [[Dillon Johnson]] — RB, Washington prospect — Waldman's fourth early-round-talent name; played through multiple injuries into the national title game, some of the best contact balance in the class, but a real breakaway-speed/explosiveness ceiling concern *(2024 pre-draft takes, stale)*
 - [[Trey Benson]] — RB, ARI — Scott Fish: not playing this year; drop candidate for Week 1 rosters
-- [[Bucky Irving]] — RB, TB — 72-yd TD run called transcendent by Chris Harris; shoulder scare, expect week 6 injury report
+- [[Bucky Irving]] — RB, TB — outrageous Week 9 showing; Harmon says gap-run scheme shift plus healthier OL has him playing elite.
 - [[Marshawn Lloyd]] — RB, GB — fallen behind Caleb Johnson per Carter and Harris after showing 'no there there' in space vs Atlanta
 - [[Khalil Herbert]] — RB, CHI (likely cut) — Waldman: top-5 waiver-wire stash if he lands in a backfield with need
 - [[Roschon Johnson]] — RB, CHI — holds goal-line work, but Waldman sees Monangai's pass-pro trust squeezing him out (2025 take)
@@ -236,7 +236,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Alexander Mattison]] — RB, LV — Signs as Zamir White's backup; Waldman defends his zero-TD 2023 as a Minnesota QB/red-zone issue, not a talent flaw.
 - [[Zach Moss]] — RB, CIN — ceding lead work to Chase Brown; Waldman keeps him as a good secondary back, 8-12 touches (2024 takes, stale)
 - [[Aidan Robbins]] — RB, BYU (2024 prospect) — Waldman: strong downhill gap runner, needs to press deeper to fit zone schemes too
-- [[Audric Estime]] — RB, DEN — Waldman: 'slightly plus Samaje Perine', good creases, likely committee not every-down (2024 takes, stale)
+- [[Audric Estime]] — RB, NO -- Waldman: stop-start ability, patient and tough runner; Denver's non-use was a Sean Payton misjudgment
 - [[Isaac Guerendo]] — RB, SF — 14 carries in Week 1 as McCaffrey manages cramps; speculative flex vs Miami (Kluge).
 - [[Isaiah Davis]] — RB, NYJ -- Waldman: good receiver/route runner, could anchor a post-Hall NYJ committee
 - [[Jalen White]] — RB, Georgia Southern (2024 prospect) — Waldman: solid short-yardage gap runner, decision-making/leverage reads are the issue
@@ -263,7 +263,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Leonard Fournette]] — RB, FA — Waldman: monitor-only 'next Latavius Murray' type until there's a real, proven role
 - [[Ashton Jeanty]] — RB, LV -- bizarre benching to 2 carries behind Mike Washington; Waldman/Harris call it temporary, Jeanty still clearly better
 - [[Trevor Etienne]] — RB, 2025 prospect — 'lunch pail' back; adequate everywhere, spot-start/tertiary projection per Angelo (2025 pre-draft takes, stale)
-- [[Ollie Gordon II]] — RB, MIA — Waldman now taking him seriously; feature-back usage, gap-scheme fit, ahead of Jalen Wright
+- [[Ollie Gordon II]] — RB, MIA — took head hit, left game; status uncertain for practice this week
 - [[Jaleel McLaughlin]] — RB, DEN — Waldman's favorite Denver back at an RB50 price; Payton receiving-back archetype (2024 takes, stale)
 - [[Clyde Edwards-Helaire]] — RB, KC — on NFI list to open 2024, out four games; no fantasy path offered (2024 takes, stale)
 - [[Deneric Prince]] — RB, KC — camp first-team reps not an endorsement; monitor only, roster risk (2024 takes, stale)
@@ -287,11 +287,11 @@ for the chronological record of ingests, queries, and lints.
 - [[Kalel Mullings]] — RB, Michigan — 2024 riser over Donovan Edwards; ex-LB downhill runner, day-three projection between Jordan Howard and Hassan Haskins (2024 takes, stale)
 - [[Donovan Edwards]] — RB, 2025 prospect — Waldman still sees untapped gap-scheme upside after market soured (2025 pre-draft takes, stale)
 - [[Nate Frazier]] — RB, Georgia — true freshman, Sharpe's pick as a future national-name back (2024 takes, stale)
-- [[Quinshon Judkins]] — RB, CLE -- ankle limiting him again; McLaughlin the top handcuff if he sits
+- [[Quinshon Judkins]] — RB, CLE — high-end RB3 but losing receiving work to Sampson three straight weeks
 - [[Kareem Hunt]] — RB, KC — Week 1 third-down and short-yardage back over Pacheco; Harris rates the role above the player
 - [[Jonathan Taylor]] — RB, IND -- expected to play then be traded; risk of limited/showcase usage vs. Dallas
 - [[Isaac Brown]] — RB, Louisville — Waldman prefers him to Bucky Irving; creative but disciplined, Clinton Portis flashes (eligibility unclear)
-- [[Rhamondre Stevenson]] — RB, NE -- muddled into a 3-man committee after a 3rd back took all 11 closeout carries off a Henderson fumble
+- [[Rhamondre Stevenson]] — RB, NE — hurt a knee late in blowout loss vs GB; unclear if injury is real or just load management.
 - [[Jerome Ford]] — RB, CLE — squeezed out by Judkins's return per Waldman/Bob Harris; Sampson keeps the change-up role
 - [[Sincere McCormick]] — RB, SF — signed after should've been rostered in 2025 per Waldman; praised as a smart, instinctive runner, not a camp arm.
 - [[Cam Skattebo]] — RB, NYG -- hamstring, hasn't practiced; Harris signals a ranking drop is likely coming
@@ -309,10 +309,10 @@ for the chronological record of ingests, queries, and lints.
 - [[Phil Mafah]] — RB, DAL — new page; Waldman: fuck it as a dynasty stash for now behind Malik Davis buzz
 - [[Jordan James]] — RB, SF -- broken rib, sidelined in camp; part of a fully banged-up 49ers backfield behind McCaffrey
 - [[RJ Harvey]] — RB, DEN — touchdown-dependent production; Waldman says Jonah Coleman may be overtaking the lead role
-- [[Dylan Sampson]] — RB, CLE — 20 touches in W1 debut, quick but small; Ciely prefers him to Judkins, Harris prefers Judkins (2025)
+- [[Dylan Sampson]] — RB, CLE — RB28-33; Saints 2nd-half usage as lead back alarms Judkins owners, still unconfirmed
 - [[Marcus Yarns]] — RB, FA — Waldman's most intriguing 2025 back; electric space player, needs 200 lbs for a complement role (2025 pre-draft)
 - [[Bhayshul Tuten]] — RB, JAX -- 29.9-pt RB2 outing; Waldman: still rising, 'a back I'd want to build around,' eyeing top-5 overall
-- [[Lan Larison]] — RB, NE — Koh's deep sleeper: elite hands, possible Woodhead-style hybrid pass-catching role (untracked co-host take)
+- [[Lan Larison]] — RB, NE — unrankable this week; Jennings' expected activation squeezes him further
 - [[James Conner]] — RB, ARI — begins season on IR, out at least 4 games with no guaranteed return; opens door for Tyler Allgeier
 - [[Kaytron Allen]] — RB, WAS — rookie, only 4 carries Wk 1, but Gold projects growing short-yardage role after JCM fumble
 - [[DeMond Claiborne]] — RB, MIN -- Angelo's top late-round rookie RB target; Waldman backs the grade, dismisses Claiborne's weak college explosive-run-rate metric
@@ -335,11 +335,11 @@ for the chronological record of ingests, queries, and lints.
 - [[Jawhar Jordan]] — RB, HOU — Koh's breakout sleeper pick; holds RB3 role, best single-game rush total by a Texans back last two years
 - [[Raheim Sanders]] — RB, CLE — rising complementary role, near-even snap split with Judkins per Waldman
 - [[R.J. Harvey]] — RB, DEN -- mostly checkdown-screen volume; Harmon doesn't buy a stock-up narrative despite raw usage
-- [[Caleb Johnson]] — RB, GB -- fumbled again, lost playing time; Harris: no juice, trending toward the doghouse
+- [[Caleb Johnson]] — RB, GB — stepped in for injured Jacobs (out 3-4 weeks); every-touch floor, tough MIN matchup
 - [[Jeremiah Love]] — RB, ARI -- on IR with ankle injury; team's 'unrelated to August sprain' framing met with skepticism
 - [[Demond Claiborne]] — RB, Wake Forest prospect -- Waldman: underrated talent, but serious ball-security red flag (7 fumbles in 2025)
 - [[Emmett Johnson]] — RB, SEA — dynasty stash per Waldman/Angelo; Walker injury history (2-4 games) makes him a 'league winner' handcuff
-- [[Jonah Coleman]] — RB, DEN — took over Denver backfield from Dobbins, scored game-winner; Nix's offense still unproven.
+- [[Jonah Coleman]] — RB, SEA -- waiver riser on 15-21 touch weeks, but questionable offense; Harris/Josh split buy vs sell.
 - [[Davon Booth]] — RB, Mississippi State prospect -- Waldman: unheralded, comps to Kyle Monangai with more burst
 - [[Miles Montgomery]] — RB, NE -- placed on IR (not cut) as a rookie UDFA; Waldman reads that as the team protecting the investment
 - [[Mike Washington Jr.]] — RB, LV (rookie) -- inside-zone hammer fit questioned under Kubiak; ADP riser after Jeanty's ankle scare
@@ -370,7 +370,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Rahsul Faison]] — RB, NCAA (South Carolina) — new prospect page; Waldman calls him an effective tight-crease, patient zone runner.
 - [[Zach Palmer-Smith]] — RB, NCAA (UAB) — new prospect page; decisive power runner, not a breakaway threat but efficient deceleration.
 - [[Freddie Brock]] — RB, NCAA (Georgia State) — new prospect page; reserve-role UDFA type if third-down game and special teams develop.
-- [[Seth McGowan]] — RB, IND — #1 Week 9 waiver add per Harris/Seeley as Jonathan Taylor trade looms; volume-over-talent bet
+- [[Seth McGowan]] — RB, IND — Harris's #1 waiver add, contingent entirely on a Jonathan Taylor trade
 - [[Sean Williams]] — RB, Kansas -- Waldman calls him underrated, a 5'9'/218 bowling ball he ranks ahead of Jonah Coleman in this range
 - [[Kalen Black]] — RB, SF — CMC backup; 15 touches (9 non-garbage) Wk1, top waiver add; hosts value at ~20-25% FAAB
 - [[Casey Concepcion]] — WR, CLE — career-high 129 yards, 55 YAC (most in NFL this season); Harmon's confidence high going forward.
@@ -382,13 +382,13 @@ for the chronological record of ingests, queries, and lints.
 - [[Robert Henry]] — RB, WAS -- Waldman calls rookie the clear better pure runner over Kaytron Allen, expects him to overtake by season's end
 - [[Jalen Wright]] — RB, MIA -- lost all second-half snaps to Ollie Gordon; unclear if role change or re-injury
 - [[JK Dobbins]] — RB, DEN — took over the lead role last week once Sean Payton assumed play-calling; unclear if durable
-- [[Corey Kiner]] — RB, NE -- new page; undrafted 'lunch-pail' back getting opportunistic series behind Stevenson/Henderson
+- [[Corey Kiner]] — RB, NE — consensus RB21; bruiser role but only 9 routes on 77 snaps, scary floor if trailing
 - [[Braylon Allen]] — RB, NYJ -- role at risk as Breece Hall returns from quad injury; split uncertain
 
 ### Wide Receivers
 - [[Justin Jefferson]] — WR, MIN -- Harmon: still NFL's best route runner/separator by his charting; bounce-back expected with Carson Wentz now at QB
 - [[Ja'Marr Chase]] — WR, CIN -- left with a concussion after a facemask/neck injury; status for Week 5 in question
-- [[Keenan Allen]] — WR, IND — Harris flags possible decline signs after quiet game vs. Chiefs; 'cookage may finally be there'
+- [[Keenan Allen]] — WR, now SF — traded from IND; Harmon: not washed, still wins short areas/man coverage; fits Shanahan scheme immediately.
 - [[Amon-Ra St. Brown]] — WR, DET — Koh's bold call: 2,000 receiving yards in 2026 fueled by a bad Lions defense and light schedule
 - [[Jameson Williams]] — WR, DET -- 100-yd bounce-back vs. soft CB matchup; Harmon says boom/bust is simply who he is, not a trend
 - [[Brandon Aiyuk]] — WR, FA -- filed for reinstatement, reports to SF facility; Harmon expects release, then a signing elsewhere by year's end
@@ -403,13 +403,13 @@ for the chronological record of ingests, queries, and lints.
 - [[DeAndre Hopkins]] — WR, BAL — Waldman contrarian garbage-time start; Harris says low routes, don't (2025)
 - [[Adam Thielen]] — WR, MIN — Harmon: effectively a paid retirement at 35, a 'ghost'; the Carolina trade aged well for Carolina (2025 takes)
 - [[Deebo Samuel]] — WR, SF -- not expected back after bye per GM John Lynch; hasn't played since Week 5
-- [[Malik Nabers]] — WR, NYG -- Harris reverses prior skepticism; now calls him simply too talented to be capped, DFS price a 'discount'
-- [[Marvin Harrison Jr.]] — WR, HOU -- scored vs Giants but played only 11 snaps; role/volume concern despite good hands shown.
-- [[Rome Odunze]] — WR, CHI -- Harmon: leads the NFL in explosive play rate among 30+ target WRs, driven by precise dig/in-cut routes
+- [[Malik Nabers]] — WR, NYG -- Waldman: Olsen broadcast 'body language' narrative is overblown media storyline, not a real concern
+- [[Marvin Harrison Jr.]] — WR, ARI — analyst fully reversed star projection; doubts Arizona ever gives him a high target share
+- [[Rome Odunze]] — WR, CHI -- scored first TD in ~1 year but also dropped another TD same drive; Harmon flags catch-point consistency as the gap
 - [[Keon Coleman]] — WR, BUF -- Harris/Overzet's #1 Week 5 add: 94% routes, 33% target share, 23.6 pts with DJ Moore out; add, don't start
 - [[Ainias Smith]] — WR, PHI — slow camp start, Johnny Wilson ahead; Waldman says he needs a year or two (2024 takes, stale)
 - [[Michael Gallup]] — WR, WAS — un-retired; former true X (95% outside 2020) Harmon sees as a longshot perimeter fit for Daniels (2025 takes)
-- [[Brian Thomas Jr.]] — WR, JAX -- Harmon: 50/50 he stays on roster after bye benching; trade value only ~3rd-round pick
+- [[Brian Thomas Jr.]] — WR, JAX — not traded at deadline; Harmon: charting shows continued decline, disengaged tape, no real trade offers materialized.
 - [[Ladd McConkey]] — WR, LAC -- collapsed from preseason WR14 outlook to outside the top 36 amid Chargers' offensive line mess
 - [[Ricky Pearsall]] — WR, SF -- PCL re-injury needs season-ending surgery, done for 2026; targeting a 2027 return at 27.
 - [[Troy Franklin]] — WR, DEN -- losing early camp rep battle to Pat Bryant; Harris not yet moving ranks but leaning that way
@@ -426,18 +426,18 @@ for the chronological record of ingests, queries, and lints.
 - [[Quentin Johnston]] — WR, LAC — having his worst season; Harmon reverses prior optimism, calls him a near-valueless cap-dump chip.
 - [[Jaxon Smith-Njigba]] — WR, SEA -- Harris's MVP pick: 1,000+ scrimmage yards, 9 TDs despite broken Seattle offense
 - [[Zay Flowers]] — WR, BAL -- outlook muted after gadget-offense Thursday dud (6 touches, 23 yards)
-- [[Puka Nacua]] — WR, LAR -- calf injury scare Thursday; no good internal replacement if he sits, status TBD
-- [[Tank Dell]] — WR, HOU — IR designation as expected; both hosts say full recovery to prior form is unlikely, possibly career-ending
-- [[Nico Collins]] — WR, HOU — snaps capped ~70% (possible hamstring mgmt); shut down by shadow coverage due to X-only alignment
-- [[Josh Downs]] — WR, IND — requested trade from Colts; Harmon expects ~3rd-rd return; eyeing KC/SF/Rams/Giants/Carolina/Steelers
+- [[Puka Nacua]] — WR, LAR — injured, out weeks; Harmon: elite but 'crash test dummy' play style raises durability/contract questions.
+- [[Tank Dell]] — WR, HOU — 100-yard game shows quick-twitch/speed restored; snap-share/fatigue test next before true WR2/3 breakout
+- [[Nico Collins]] — WR, HOU -- still playing well, but 78% route share with low target rate raises 2027 roster-fit/trade questions per Harmon
+- [[Josh Downs]] — WR, KC — Andy Reid's man-beater at Z replacing Rice's role; real breakout projected for 2027, not now
 - [[Marvin Mims Jr.]] — WR, DEN — Harris and Daigle would drop him for Troy Franklin; Payton clearly does not see him as the guy (2025 takes)
 - [[Jalen Hyatt]] — WR, NYG — boom/bust deep threat; needs a Wan'Dale Robinson injury to matter (2025 takes)
 - [[Rashee Rice]] — WR, KC — back from absence, immediately plugged into slant/screen role with a TD.
 - [[Davante Adams]] — WR, LAR -- out for most of the rest of the regular season per Harris
 - [[Gabe Davis]] — WR, BUF — torn ACL, out for the season; Bills' outside WR room now the league's thinnest per Harmon
 - [[Khalil Shakir]] — WR, BUF — Waldman: close to but short of 1,000 yards; Brady's spread design, not a talent issue (2025 takes)
-- [[Drake London]] — WR, ATL — relevant again riding hot Penix; best stretch for at-cost managers per Waldman
-- [[Michael Wilson]] — WR, ARI -- gutted out 2 broken ribs for game-winning catch; Graziano/Waldman float top-30 2027 ADP, Puka Nacua comp
+- [[Drake London]] — WR, ATL -- Harris dropped ROS rank 17 to 31 after quiet game; both hosts leaning sell amid Falcons QB chaos.
+- [[Michael Wilson]] — WR, ARI — played through neck fracture three quarters; recovery outlook unclear, spine injuries unpredictable
 - [[George Pickens]] — WR, DAL -- Harmon: unlikely to be traded despite rumors; Cowboys cling to NFC East hopes at ~4-4
 - [[Diontae Johnson]] — WR, FA — cut by Cleveland; Harmon thinks his career is over, biggest bag fumble
 - [[Tyler Lockett]] — WR, LV — released by TEN, signed with Raiders; Harmon says his play/speed have declined, opened door for Dike in TEN
@@ -446,7 +446,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Ronnie Bell]] — WR, SF — a name to know mostly for injury-contingency reasons behind Aiyuk/Deebo, not his own emergence *(2024 takes, stale)*
 - [[Dontayvion Wicks]] — WR, GB -- worth a speculative add; downfield usage (nearly 20 aY/tgt) vs Makai Lemon's short/slot role.
 - [[Romeo Doubs]] — WR, NE -- Angelo: drops issue plus a concerning 'wasn't locked in' postgame quote in Week 1
-- [[Christian Watson]] — WR, GB -- big target share but hands/drops and lingering health concerns cap the ranking
+- [[Christian Watson]] — WR, GB -- 5th-year breakout; most improved vs. man coverage, 30.5% deep-target share, Harmon no longer calls him boom/bust
 - [[Cedric Tillman]] — WR, CLE -- Harris's #5 2026 riser pick; value 'destroyed' by IR stint, not talent, per Harris
 - [[Tyler Scott]] — WR, CHI — "overrated on speed" pre-draft per Waldman; used as a one-dimensional RPO/deep-shot option, a Darnell-Mooney-before-he-developed comp *(2024 takes, stale)*
 - [[Jonathan Mingo]] — WR, DAL — Harmon questions whether he makes the roster; power-slot-only path blocked by Lamb, athletic traits under-delivered
@@ -465,7 +465,7 @@ for the chronological record of ingests, queries, and lints.
 - [[DeMarcus Robinson]] — WR, LAR — Rams' only real vertical/outside option post-Nacua; 75% outside, top aDOT on team (2024 takes, stale)
 - [[Jahan Dotson]] — WR, ATL — signed with Falcons behind Drake London; Harmon projects ~750 yards with real opportunity
 - [[Adonai Mitchell]] — WR, IND -- Waldman: now Indy's true WR2 over Omar Cooper Jr, strong route-running game vs Raiders
-- [[Xavier Worthy]] — WR, KC — Harmon: too small for outside/contested role; 3-11 vs Seattle; weak link atop a thin WR room
+- [[Xavier Worthy]] — WR, KC — limped off with a hamstring injury vs NYJ; Harris says Chiefs' need for outside WR help grows more urgent.
 - [[Ja'Lynn Polk]] — WR, NO — unexpectedly retired Aug 2026 after 33 career targets; Harmon: prospect miss, partly poor role fit in NE
 - [[Michael Pittman Jr.]] — WR, PIT (traded from IND) — extended 3yr/$59M; Harmon's 'perfect Rodgers receiver' fit
 - [[D.J. Moore]] — WR, BUF -- sprained AC joint (not a collarbone break); status TBD for Week 3, gets 10 days rest
@@ -553,7 +553,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Nick Nash]] — WR prospect, San Jose State — Waldman intrigued but not in love; timed speed decides his ceiling
 - [[Jacob Cowing]] — WR, SF — 67 rookie routes and mostly special teams; getting some Deebo-style jet-sweep work in OTAs
 - [[Luther Burden III]] — WR, CHI — WR26, outproducing Odunze from the slot; dangerous after catch, unproven vs. man coverage (Harris).
-- [[Matthew Golden]] — WR, GB -- 27% target share, top-30 rest-of-season; ranked ahead of Watson as offense's 'easy button'
+- [[Matthew Golden]] — WR, GB -- Harmon's most improved player in the NFL; top-6 EPA vs. both man and zone, 44.1% of GB's deep targets
 - [[Jalen Royals]] — WR, KC — Harmon's Rashee Rice comp; healthy after rookie-year knee tendinitis, getting starting OTA reps with Rice out
 - [[Andrew Armstrong]] — WR, MIA — undrafted Arkansas SEC receiving leader; Harmon day-two grade, decent X profile, 25-year-old rookie
 - [[Konata Mumpfield]] — WR, LAR — Waldman comps traits to Davante Adams; ceiling range Antonio Bryant/Brandon Lloyd
@@ -591,22 +591,22 @@ for the chronological record of ingests, queries, and lints.
 - [[Elijah Badger]] — WR, KC — UDFA; Harmon says he may be Kansas City's best X candidate, 20 YPR at Florida, press work needed (2025 takes)
 - [[KC Concepcion]] — WR, CLE — drafted 24th, Harmon's pre-draft favorite; best press-man beater in class, projects heavy multi-alignment role
 - [[Jordyn Tyson]] — WR, NO — recurring hamstring/knee injuries; Waldman says shut him down for the year, re-injury risk 'Will Fuller territory'
-- [[Antonio Williams]] — WR, WAS -- Harmon: ran 88% of routes in Wk8 (team-high), probably Washington's best pass-catcher; tough Wk9 vs. Rams
+- [[Antonio Williams]] — RB, BUF — rookie both hosts say should be 'rostered everywhere'; favorable 4-game schedule ahead
 - [[Nyck Harbor]] — WR, South Carolina — on Waldman's 2026 do-not-draft list; elite track athlete who makes everything look hard, hosts want him at TE
 - [[Evan Stewart]] — WR, Oregon — on the hosts' 2026 do-not-draft list; couldn't out-produce Tez Johnson as Oregon's third option
 - [[Efton Chism III]] — WR, NE — 'definitely worth adding' per Waldman while Stefon Diggs is out; likely a bye-week piece once Diggs returns.
-- [[Jordan Watkins]] — WR, SF — 2025 4th-rounder; YAC and run blocking, but spiky college production and poor explosion testing
+- [[Jordan Watkins]] — WR, SF — moved outside top 80 to inside top 48; winning man coverage, not scheme-manufactured
 - [[Jimmy Horn Jr.]] — WR, CAR — Waldman: buzz is warranted, unique big-play slot; must prove coverage reads and man-beating (2025)
 - [[Justyn Ross]] — WR, FA — released from KC; timing route runner needing a scheme fit; Waldman likes a Steelers flanker role (2025)
 - [[Beaux Collins]] — WR, NYG — camp riser; Waldman sees WR3 this year but journeyman long-term
-- [[Jalen Waddle]] — WR, DEN — banged up, Broncos not force-feeding him targets; Carter ranks WR29, open to sitting him.
+- [[Jalen Waddle]] — WR, DEN — ruled out at halftime with concussion; Denver's bye next week aids recovery window
 - [[Jacoby Meyers]] — WR, JAX — Waldman: more than a band-aid, could be a 2-3 year cornerstone as Jaguars pivot passing scheme around Lawrence
 - [[Jaylen Noel]] — WR, HOU -- WR12 pace last 3 weeks but crowded room (Harrison Jr., Tank Dell) keeps both hosts off starting him
 - [[Braxton Berrios]] — WR, HOU — new page; efficient slot role-player (5/5 Week 8) but limited downfield/man-coverage upside per Harmon
 - [[Brandon Cooks]] — WR, BUF — waiver-wire pickup now Bills' most important outside WR per Harmon; 54% route rate
 - [[Mason Tipton]] — WR, NO -- UDFA out of Yale (4.33 40) stepping into Brandon Cooks's clear-out role for Chris Olave
 - [[Tyrell Shavers]] — WR, BUF — torn ACL ends season; Harmon says he was carving out real role before the injury
-- [[Carnell Tate]] — WR, TEN — leads rookie WRs in yards/route run (2.0); 8% drop rate a real concern per Harmon.
+- [[Carnell Tate]] — WR, TEN — 7-game film study: outside X flashing vs. man coverage; Waldman's Jefferson comp called premature
 - [[Makai Lemon]] — WR, PHI — drops tied to McKee's slow windup per Harmon/Koh; outlook improves once DeVonta Smith returns.
 - [[Chris Brazzell]] — WR, CAR -- Waldman/Bob Harris favor Brazzell over Legette/Metchie for the open WR3 job
 - [[Chris Bell]] — WR, MIA — off PUP and practicing after ACL rehab; both hosts flag as a Week 1 waiver add, possible Dolphins alpha
@@ -626,9 +626,9 @@ for the chronological record of ingests, queries, and lints.
 - [[Germie Bernard]] — WR, IND — Angelo's easy-button slot bet vs Waldman's caution on the Rodgers/Howard/Rudolph QB picture
 - [[Chase Roberts]] — WR prospect (BYU) -- Harmon: age-25 red flag, catch-radius strengths; power-slot comp, PFA/round-7 grade
 - [[Brendan Thompson]] — WR, NFL Draft Prospect -- new small-school name; Waldman comps him to a 'poor man's Jordan Addison'
-- [[Deion Burks]] — WR, IND — Day 3 rookie; Harmon's dynasty stash if/when Josh Downs is traded away
-- [[Jordan Tyson]] — WR, NYJ — on IR, may not debut until ~Week 9; Harmon's zone-beating talent, trust tree at zero early
-- [[Omar Cooper Jr.]] — WR, NYJ — zero targets despite back-to-back 100-yd games; Harmon says crowded Jets WR room, not a talent issue.
+- [[Deion Burks]] — WR, IND — 7th-round rookie; Harmon liked tape as 3rd-round talent; projected slot/Z starter after Downs and Allen trades.
+- [[Jordan Tyson]] — WR, DEN -- Waldman on rookie debut: 'volatility personified,' big-play flashes mixed with recurring technical mistakes
+- [[Omar Cooper Jr.]] — WR, NYJ — injured in garbage time vs KC, couldn't walk off; Week 10 status unclear.
 - [[Aaron Anderson]] — WR prospect, LSU — solid release tools, needs to stop rounding off breaks per Waldman
 - [[Brennan Thompson]] — WR, 2026 draft prospect (Miss St) -- explosive but skewed-alignment deep-only profile; Tank Dell/John Brown comp
 - [[Camden Brown]] — WR prospect, Georgia Southern (ex-Auburn) — physical catch-point/YAC talent, raw route technique
@@ -644,17 +644,17 @@ for the chronological record of ingests, queries, and lints.
 - [[Jacoby Lane]] — WR, BAL -- rookie emerging as waiver WR1 add; passed Bateman on the depth chart per Harris/Fish
 - [[Eric McAllister]] — WR, FA (TCU prospect) — 1,200-yd 2025 but Jones fracture + aggravated assault arrest; may fall out of draft
 - [[Cyrus Allen]] — WR, KC — Day 3 rookie flashing; led Chiefs WRs with 18 yds vs Seattle despite still learning playbook
-- [[Reggie Virgil]] — WR prospect (Texas Tech) -- Harmon: day-three zone-beating Z/slot; strong ball tracking, limited long speed vs press
+- [[Reggie Virgil]] — WR, ARI — depth prospect; Harmon: 80% success vs zone, good catch-point skills, bullied by press; emergency target share only.
 - [[Jeff Caldwell]] — WR prospect (Cincinnati) -- elite testing, Christian Watson comp, but weak tape; Harmon warns vs Day 1 X-receiver bet
 - [[Xavier Thomas]] — WR, CHI — late Bears pick; 4.48 speed comped loosely to Henry Ruggs, fringe dynasty dart-throw
-- [[Caleb Douglas]] — WR, MIA — Seeley's #4 Week 9 add; Denzel Boston comp, favorable schedule, 18-20pt upside with Malik Willis
+- [[Caleb Douglas]] — WR, MIA -- Waldman feeling him over his RSP grade; strong route runner, but untested vs. man coverage, 2-3yr dynasty window
 - [[Kevin Coleman]] — WR, MIA -- Day 3 pick; slippery after catch, competes with Malik Washington for slot snaps
 - [[Zachariah Branch]] — WR, NYG -- Waldman skeptical of minicamp hype itself, but sees real opportunity behind a thin depth chart
 - [[Zavion Thomas]] — WR, CHI -- 3rd-round pick; speedy leverage/kick-return piece projected as Kalief Raymond replacement, limited target share
 - [[Devin Duvernay]] — WR/KR, ARI — speculative Danny Woodhead-style flier; Waldman doubtful it happens absent an RB injury run
 - [[Kayshawn Boutte]] — WR, HOU -- traded from NE; Harris calls him a fringe WR3, skeptical of fantasy relevance
 - [[Dylan Bell]] — WR, MIN -- rookie deep-stash watch per Waldman; competing with Tai Felton for WR4 role, not roster-worthy yet
-- [[Jeremy Bernard]] — WR, PIT — emerged as real slot weapon; driving top-10 offense since Wk3 alongside Metcalf/Washington
+- [[Jeremy Bernard]] — WR, PIT — PPR underneath role ranked ahead of Metcalf this week; boom/bust track record
 - [[Dontavian Wicks]] — WR, PHI -- now with Eagles; Sirianni's Keenan Allen comp met with skepticism after year-two regression
 - [[Jalen Polk]] — WR, NO -- unexpectedly retired at 24; finishes career with 33 targets, 87 yards, 2 TDs.
 - [[Stefan Diggs]] — WR, WAS — signed 1-yr deal; RP charting held steady post-ACL, still elite man-coverage separator at 32
@@ -665,8 +665,8 @@ for the chronological record of ingests, queries, and lints.
 - [[Laquan Treadwell]] — WR, IND — deep-league streamer only if Pierce misses time; Waldman flags drop history, no in shallower formats
 - [[Kalif Raymond]] — WR, CHI — 32yo veteran unexpectedly leads Bears in targets/YPRR under Ben Johnson; Harmon expects role to fade late-season
 - [[Juwan Jennings]] — WR, MIN — dead-last among 83 qualified WRs in targeted-routes rate (4.2%); 49ers reunion rumored.
-- [[Brian Thomas Jr]] — WR, JAX — Harmon: inflection point reached, trade 'a matter of when not if'; zero 2nd-half snaps behind [[Travis Hunter]]
 - [[Omar Cooper Jr]] — WR, NYJ — back-to-back 100-yard games; used as backfield mismatch, Harmon's confidence very high, could lead rookie WRs.
+- [[C.J. Daniels]] — WR, LAR — 7th-round rookie; Harmon likes hands and route-tree discipline, no slant yet; deep dynasty stash amid Rams injuries.
 
 ### Tight Ends
 - [[T.J. Hockenson]] — TE, MIN — ~17 targets with Jefferson out/hobbled; Waldman says Hockenson looks fully healthy in a featured 'Greg Olsen'-type role.
@@ -679,7 +679,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Kyle Pitts]] — TE, ATL -- 3 TDs in two weeks; Harris: 'drop your starter and pick up Kyle Pitts,' calling him great, not just good
 - [[Pat Freiermuth]] — TE, PIT -- Waldman: renewed hope for top-12 TE outcome with Rodgers throwing him the ball
 - [[Brycen Hopkins]] — TE, LAR — pending free agent, promising but flawed (RAC ability, athletic, but poor blocker with drop issues); Dustin Keller comp; deep-league stash or wait-and-see, not a lead-role bet *(2024 takes, stale)*
-- [[Brock Bowers]] — TE, LV -- broadcast implied a lingering knee issue post-Week-4 despite playing; targets funneled elsewhere
+- [[Brock Bowers]] — TE, LV -- clear TE1 talent, but value swings entirely on rookie QB Fernando Mendoza; possible buy-low window.
 - [[George Kittle]] — TE, SF — only 30 of 64 snaps back from Achilles, fewer than backup Luke Farrell; Harris calls return 'a work in progress'
 - [[David Njoku]] — TE, CLE -- effectively a 2026 cap casualty per Harmon/Koh, part of $54M cut for players no longer on the roster
 - [[Ja'Tavion Sanders]] — TE, CAR — Waldman: underrated at TE31, ~700-yard pace pre-injury plus red-zone TDs = starter (2025 takes)
@@ -730,7 +730,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Thomas Fidone]] — TE, NYG -- Waldman: crowded room, but Fidone's blocking/catch-point skills project a future starter
 - [[Gunnar Helm]] — TE, TEN — Waldman vaulted him above consensus after Okonkwo's role faded; Hunter Henry-type comp
 - [[Jackson Hawes]] — TE, BUF -- Waldman stashing him late as a deep-dynasty TE-premium luxury pick amid Dawson Knox release rumors
-- [[Terrance Ferguson]] — TE, LAR — Harris pulls him off the sleeper list; ADP has caught up to his own (bullish) Almanac valuation
+- [[Terrance Ferguson]] — TE, LAR — hamstring setback kept him off activation; unclear if he'll even have a roster spot next two weeks.
 - [[Oronde Gadsden II]] — TE, LAC -- Harris: quietly talented, deserves more usage even if most production came in garbage time
 - [[Moliki Matavao]] — TE, UCLA — Waldman: polished zone route runner, but goes down far too easily after the catch for his size (2025 pre-draft)
 - [[Mitchell Evans]] — TE, Notre Dame — Waldman: zone separator with size, but clap-catches and struggles changing direction in space (2025 pre-draft)
@@ -750,7 +750,7 @@ for the chronological record of ingests, queries, and lints.
 - [[Noah Fant]] — TE, CIN — Waldman reverses to positive: schemed-up beneficiary of Chase/Higgins attention, not a weekly must-start
 - [[Payne Durham]] — TE, TB — red-zone streamer if Otton sits; Waldman praises his hands and short-area work
 - [[Juwan Johnson]] — TE, NO — top-4 waiver add; 100% of dropbacks on field, sneaky TE1 with Taysom Hill out most of the season (2025)
-- [[Darren Waller]] — TE, MIA -- Waldman calls him a potential league-winner on return; projects him as Miami's '1B' receiver
+- [[Darren Waller]] — TE, CAR -- Waldman: Claypool/Galladay-style complementary usage, could play 2-3 more years if not forced into alpha role
 - [[Hunter Henry]] — TE, NE — sell-high 'found money' TE9; Harris doubts any buyer exists (2025 takes)
 - [[Greg Dulcich]] — TE, MIA — Angelo rest-of-season buy purely on negative game script in Miami (2025 takes)
 - [[Charlie Woerner]] — TE, ATL -- blamed by Waldman for missed blocks that stuffed Bijan Robinson runs in Week 8
