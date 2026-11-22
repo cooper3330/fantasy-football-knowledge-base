@@ -27,6 +27,7 @@ aliases: [Samajay Piran]
 - 2025-12-08 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2025-12-08]]): Harris called this 'probably the best I ever saw Samaje Perine play,' picking up third- and fourth-down work behind [[James Cook]] against Cincinnati - but was clear Buffalo fantasy managers should still be using Cook, not Perine.
 - 2025-12-23 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2025-12-23]]) [Redraft (Standard)]: Perine scored a touchdown in the two-minute drill even with [[Chase Brown]] otherwise dominant, and Harris names him his #5 championship waiver add given how many managers are chasing running backs right now. His case: even in that game, Perine still got roughly a third of the touches and, crucially, still gets goal-line carries -- Brown's touchdowns that game came from outside the red zone. Harris compares Perine's ceiling to 'kind of not quite David Montgomery from 2024' but around 80% of that value, and likes the matchup against a Cardinals defense he hopes turns into a shootout with Jacoby Brissett's Arizona offense.
 - 2026-10-13 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-13]]): With Chase Brown benched after a fumble, Perine took over in the power run game against Miami and had real success running straight ahead -- Harris says 'he's slow and doesn't have moves, but if you call power plays between the guards he will run forward until he smacks into something.' He scored on an arrow route out of the backfield on third down. Harris frames this as a situational, goal-line/power-run role rather than a threat to Brown's lead role long-term.
+- 2026-11-16 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-16]]): Perine came in for the one-inch goal-line punch-in after Chase Brown was ruled down just short on what would have been his third touchdown.
 
 ## Related Concepts
 - [[Javonte Williams]]
@@ -34,3 +35,4 @@ aliases: [Samajay Piran]
 - [[Carson Steele]]
 - [[Role Difficulty and Replaceability]]
 - [[Fantasy Playoff Week Value Weighting]]
+- [[Goal Line Vulture Panic and Snap Share Evidence]]

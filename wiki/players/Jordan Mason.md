@@ -37,6 +37,7 @@ tags: [player]
 - 2026-08-17 — According to [[Chris Harris]] ([[Harris Football Podcast - 2026-08-17]]): Harris notes most guests on the show have questioned why Mason's redraft ADP is so low, though Mason has also 'spit the bit' a couple of times, leaving some waiver-wire appeal for [[DeMond Claiborne]] behind him if Mason struggles or gets hurt.
 - 2026-09-18 — According to Chris Harris ([[Harris Fantasy Football Podcast - 2026-09-18]]) [Redraft (Standard)]: Mason is on IR with a thumb injury and is eligible to return in Week 7. [[Aaron Jones]] should see an increased workload against the Bears in the meantime.
 - 2026-10-23 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-23]]) [Redraft (Standard)]: Harris has Mason in an aggressive spot in his rankings and plans to use him personally against the Colts this week, though he's currently ranked behind [[Aaron Jones]] for this specific week with mobility to move higher.
+- 2026-11-16 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-16]]) and Sam Gold (guest, not a tracked expert) ([[Harris Fantasy Football Podcast - 2026-11-16]]): Mason posted a respectable yardage total but much of it was clock-killing work, and Harris describes him as a 'pure power back' who needs a clean crease that Minnesota's offensive line isn't consistently providing. Both hosts see his ceiling capped while touches are split down the middle with Aaron Jones, but think better game scripts from an improving defense could open things up.
 
 ## Related Concepts
 - [[Dynasty]]

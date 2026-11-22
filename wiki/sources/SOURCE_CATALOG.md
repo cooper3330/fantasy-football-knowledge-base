@@ -689,6 +689,10 @@ Once ingested, each episode also gets a summary page in `wiki/sources/`.
 | 2026-11-12 | [[Matt Harmon]] | Why Did the Rams Do NOTHING?! + Chiefs & 49ers Load Up and the Minnesota Savior | [[Reception Perception The Show - 2026-11-12]] |
 | 2026-11-13 | [[Chris Harris]] | Five Pivotal Players For The Rest Of 2026 | [[Harris Fantasy Football Podcast - 2026-11-13]] |
 | 2026-11-13 | [[Matt Waldman]] | Brian Thomas, Bryce Young, Tank Dell, and Josh Downs: Going Deep with Brandon Angelo | [[Matt Waldman's RSP Cast - 2026-11-13]] |
+| 2026-11-16 | [[Chris Harris]] | Week 10 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-16]] |
+| 2026-11-16 | [[Matt Waldman]] | Feel It or F**k It 11.16.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-11-16]] |
+| 2026-11-17 | [[Matt Harmon]] | Ja'Marr, JSN, Pickens (and more) were UNLEASHED in Week 10! | [[Reception Perception The Show - 2026-11-17]] |
+| 2026-11-17 | [[Chris Harris]] | Week 11 Waivers & More W10 Game Film | [[Harris Fantasy Football Podcast - 2026-11-17]] |
 
 <!-- Claude: append a row per ingested episode as you process it:
      | date | expert | episode | summary page |

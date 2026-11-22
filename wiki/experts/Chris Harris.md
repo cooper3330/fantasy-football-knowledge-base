@@ -18,6 +18,8 @@ Host of the Harris Football Podcast.
 
 
 ## Sources
+- [[Harris Fantasy Football Podcast - 2026-11-17]] — Week 11 waiver episode plus Week 10 game-film review across six games; ran the usual countdown waiver segment with guest Scott Fish (FantasyCares.com, not tracked), surfacing Seth McGowan, Xavier Hutchinson, Pat Bryant, Antonio Williams and Adonai Mitchell as targets and flagging a real workload crack for Jonathan Taylor.
+- [[Harris Fantasy Football Podcast - 2026-11-16]] — Week 10 game-film solo recap plus a Sam Gold (untracked guest) segment; heavy emphasis on tape over box scores, flagging Houston's and New Orleans' crowded receiver rooms, the Love/Stroud streakiness comparison, and the Kyren Williams/Blake Corum rotation shift to watch.
 - [[Harris Fantasy Football Podcast - 2026-11-13]] — Ran a Washington-Giants game recap and Friday injury rundown, then hosted Cousin Josh's 'five pivotal players' countdown (Coleman, Bowers, Hall, Williams, London), lowering his own ROS ranks on Drake London (17->31) and Kyren Williams (to 16 overall) and voicing new skepticism on Jaden Daniels.
 - [[Harris Fantasy Football Podcast - 2026-11-12]] — Week 10 trade-deadline reaction (Cousins/Allen/Downs) plus a full seven-game 'Film Futures' charting session on rookie Carnell Tate, weighing his tape against Cam Ward's erratic quarterbacking.
 - [[Harris Fantasy Football Podcast - 2026-11-10]] — Week 10 waiver/film-review episode with guest John Daigle (Establish the Run, not tracked); Harris closes the book on Carson Wentz, is skeptical of Audric Estime and Tank Dell relative to Daigle, and is high on Caleb Douglas as a dynasty breakout and Jonah Coleman as Denver's clear lead back.

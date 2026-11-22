@@ -1872,6 +1872,18 @@
       "title": "Year 2 Profiles Continued!",
       "transcript_source": "whisper"
     },
+    "6cb988cc-08fb-45c1-a1de-a6527e77e3cd": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-16",
+      "guid": "6cb988cc-08fb-45c1-a1de-a6527e77e3cd",
+      "last_checked": "2026-11-16",
+      "pub_date": "2026-11-16",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-11-16-harris-week-10-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 10 Game Film Review",
+      "transcript_source": "whisper"
+    },
     "6ce739f8-b3f7-11ef-b76b-6fb416abeaf0": {
       "expert": "Matt Harmon",
       "first_seen": "2026-08-10",
@@ -2424,6 +2436,18 @@
       "title": "Super-Deep Sleepers For 2026 - Part 1",
       "transcript_source": "whisper"
     },
+    "8IkCE53754gxU7NMMHm3i9S6a1WGQlog": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-11-19",
+      "guid": "8IkCE53754gxU7NMMHm3i9S6a1WGQlog",
+      "last_checked": "2026-11-19",
+      "pub_date": "2026-11-19",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/transcripts/reception-perception/2026-11-19-rp-makai-malachi-gaining-steam-the-legend-of-parker-washington-coker-conc.md",
+      "status": "fetched",
+      "title": "Makai & Malachi Gaining Steam, The Legend of Parker Washington & Coker Concerns",
+      "transcript_source": "whisper"
+    },
     "8e32740f-c58e-486d-849b-9a9fb8adf071": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-10",
@@ -2880,6 +2904,18 @@
       "title": "NFC North Preview!",
       "transcript_source": "whisper"
     },
+    "a29849de-df94-4e68-885d-de673907f92c": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-17",
+      "guid": "a29849de-df94-4e68-885d-de673907f92c",
+      "last_checked": "2026-11-17",
+      "pub_date": "2026-11-17",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-11-17-harris-week-11-waivers-more-w10-game-film.md",
+      "status": "ingested",
+      "title": "Week 11 Waivers & More W10 Game Film",
+      "transcript_source": "whisper"
+    },
     "a2c9d424-55c6-4979-825d-1da1e716ea7a": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-20",
@@ -3070,6 +3106,18 @@
       "staged_path": "raw/ingested/harris-football/2025-09-22-harris-week-3-game-reviews.md",
       "status": "ingested",
       "title": "Week 3 Game Reviews",
+      "transcript_source": "whisper"
+    },
+    "b55d2bdd-5970-4e2b-87c6-0f1e827f82a1": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-20",
+      "guid": "b55d2bdd-5970-4e2b-87c6-0f1e827f82a1",
+      "last_checked": "2026-11-20",
+      "pub_date": "2026-11-20",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/transcripts/harris-football/2026-11-20-harris-2026-trade-deadline-special.md",
+      "status": "fetched",
+      "title": "2026 Trade Deadline Special",
       "transcript_source": "whisper"
     },
     "b6455dfa-63b2-4615-a0e8-c21e24503b41": {
@@ -4668,6 +4716,18 @@
       "title": "Week 12 Game Film Review",
       "transcript_source": "whisper"
     },
+    "dmjCpZlNLPISoDjk4ztQOPzGVzmjEoIN": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-11-17",
+      "guid": "dmjCpZlNLPISoDjk4ztQOPzGVzmjEoIN",
+      "last_checked": "2026-11-17",
+      "pub_date": "2026-11-17",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-11-17-rp-jamarr-jsn-pickens-and-more-were-unleashed-in-week-10.md",
+      "status": "ingested",
+      "title": "Ja'Marr, JSN, Pickens (and more) were UNLEASHED in Week 10!",
+      "transcript_source": "whisper"
+    },
     "e18b242d-0b6b-46b9-bc15-80e5438090d9": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-10",
@@ -4690,6 +4750,18 @@
       "staged_path": "raw/ingested/harris-football/2026-08-20-harris-flag-players-offenses-we-might-be-wrong-about.md",
       "status": "ingested",
       "title": "Flag Players & Offenses We Might Be Wrong About",
+      "transcript_source": "whisper"
+    },
+    "e22c6119-0abd-4ca8-9c01-67ffc010dcea": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-19",
+      "guid": "e22c6119-0abd-4ca8-9c01-67ffc010dcea",
+      "last_checked": "2026-11-19",
+      "pub_date": "2026-11-19",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/transcripts/harris-football/2026-11-19-harris-week-11-lineup-decisions-much-more.md",
+      "status": "fetched",
+      "title": "Week 11 Lineup Decisions & Much More",
       "transcript_source": "whisper"
     },
     "e2469c2c-7f65-47bd-89c2-e9e2b957adb8": {
@@ -7738,6 +7810,18 @@
       "staged_path": "raw/ingested/rsp-cast/2026-11-13-rsp-brian-thomas-bryce-young-tank-dell-and-josh-downs-going-deep-with-bran.md",
       "status": "ingested",
       "title": "Brian Thomas, Bryce Young, Tank Dell, and Josh Downs: Going Deep with Brandon Angelo and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54664": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-11-18",
+      "guid": "https://mattwaldmanrsp.com/?p=54664",
+      "last_checked": "2026-11-18",
+      "pub_date": "2026-11-16",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-11-16-rsp-feel-it-or-fit-111626-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 11.16.26 with Bob Harris and Matt Waldman",
       "transcript_source": "whisper"
     },
     "lBVG9RPlKrEDgQb54y8GBiUotJw46bNn": {

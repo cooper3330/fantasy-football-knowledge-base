@@ -56,6 +56,7 @@ tags: [player]
 - 2026-11-03 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-03]]): Corum scored a 23-yard third-quarter touchdown against the Chargers, showing 'great burst' to make a safety miss, after Los Angeles turned to both him and [[Kyren Williams]] with healthy workloads in the second half following a scoreless rushing first half. Asked live whether Corum is good, Harris answered directly: 'Blake Corum's good' - saying he can't distinguish between Corum and Williams in quality, with both graded as very good players in what looks increasingly like a true committee. [Best Ball] [Dynasty]
 - 2026-11-09 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-09]]): Blake Corum played 27 of the Rams' offensive snaps to Kyren Williams's 46, but got whole drives to himself rather than a true rotation, and he was the back on the field for the Rams' only sustained, effective drive of the game, in the third quarter -- evidence, per Harris, that Corum is carving out a real role even while trailing Williams in total snaps.
 - 2026-11-13 — According to Cousin Josh (not a tracked expert) ([[Harris Fantasy Football Podcast - 2026-11-13]]): Corum has outscored [[Kyren Williams]] over the past four weeks, largely on touchdown variance, but Josh says he's 'not as concerned about Corum' as he is about the overall state of the Rams' passing game -- he still views Williams as the better buy target given the roughly 70/30 snap split in Williams' favor, rather than reading Corum's recent scoring as a real role change. [Dynasty]
+- 2026-11-16 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-16]]) [Redraft (Standard)]: Corum scored for the sixth straight game, this time banging in a short touchdown after Tyler Higbee got the initial try when a Kyron Williams score was wiped out by penalty. With Corum getting a bunch of clock-killing work even after a Beck interception when Williams would normally be back in, Harris says Corum 'deserves to be ranked pretty close to Kyren Williams going forward' if the role split continues.
 
 ## Related Concepts
 - [[Pace Control and Movement Intellect]]
@@ -74,3 +75,4 @@ tags: [player]
 - [[Existing Roster Talent and Prospect Opportunity]]
 - [[Offensive Environment Tiers and Trade Targets]]
 - [[Training Camp Report Skepticism]]
+- [[Positional Versatility and Roster Redundancy]]

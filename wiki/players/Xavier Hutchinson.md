@@ -32,6 +32,8 @@ tags: [player]
 - 2026-10-06 — According to Chris Harris ([[Harris Fantasy Football Podcast - 2026-10-06]]): Xavier Hutchinson has been passed on Houston's receiver depth chart by Jaylin Noel in three-receiver personnel, at least for this game, per Harris's film review.
 - 2026-10-29 — According to [[Matt Harmon]] ([[Reception Perception The Show - 2026-10-29]]): Harmon suggested Xavier Hutchinson is likely 'great on the whiteboard' -- he clearly knows Houston's complex, Patriots-derived route tree -- which is why he keeps getting snaps in jumbo/6-plus-offensive-lineman packages even over more talented options, to the point the staff had him attempt a pass late in the game. Harmon sees this as symptomatic of Houston overcomplicating its offense rather than simply feeding its best players.
 - 2026-11-10 — According to [[Matt Harmon]] ([[Reception Perception The Show - 2026-11-10]]): Xavier Hutchinson led the Texans in routes run at 85% of dropbacks and was deployed as the 'power slot' receiver in Week 9 against the Chargers -- a role Harmon had previously expected to go to a healthy Tank Dell. Harmon cited this as evidence that Houston's receiver-room usage is still unsettled even after the Dell and Marvin Harrison Jr. additions.
+- 2026-11-16 — According to [[Matt Waldman]] ([[Matt Waldman's RSP Cast - 2026-11-16]]) [Redraft (Standard)]: Waldman increasingly sees Xavier Hutchinson settling into a [[JuJu Smith-Schuster]]-type role - working mostly from the slot, winning against linebackers rather than cornerbacks, and valuable as a blocker but not as a separator outside. He contrasts that with the more explosive run-after-catch player Hutchinson was at Iowa State, saying the more he watches the NFL tape, 'the more I see Juju Smith-Schuster.'
+- 2026-11-17 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-11-17]]): [[Xavier Hutchinson]] has scored in three straight games, drawing 5-6+ targets most weeks (9 last week) and showing [[C.J. Stroud]]'s trust, working mostly out of the slot against a Colts defense that plays heavy man coverage. Harris lists him as a Week 11 waiver target, framing the add partly as a rebuttal to '[[Tank Dell]] people' who called Dell elite off one fluky, should-have-been-intercepted deep ball last week -- Harris's point is that in this scattershot Texans passing attack, 'any of them can' go off on a given week, and picking a favorite ancillary receiver is largely guesswork.
 
 ## Related Concepts
 - [[Nico Collins]]
@@ -42,3 +44,4 @@ tags: [player]
 - [[Waiver Wire Archetypes and Organizational Support]]
 - [[Usage as Evidence of Ability]]
 - [[Manufactured Touches vs Natural Separation]]
+- [[Alpha Receiver vs Committee Pass Catchers]]
