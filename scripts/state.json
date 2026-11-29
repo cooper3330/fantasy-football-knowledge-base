@@ -720,6 +720,18 @@
       "title": "Week 9 Game Film Review",
       "transcript_source": "whisper"
     },
+    "4321ffa0-6f43-43d1-b8b8-7d7213b61280": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-24",
+      "guid": "4321ffa0-6f43-43d1-b8b8-7d7213b61280",
+      "last_checked": "2026-11-24",
+      "pub_date": "2026-11-24",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-11-24-harris-week-12-waiver-wire-more-w11-game-film.md",
+      "status": "ingested",
+      "title": "Week 12 Waiver Wire & More W11 Game Film",
+      "transcript_source": "whisper"
+    },
     "442d4d36-426c-4593-8152-c712245b1c16": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-04",
@@ -2316,6 +2328,18 @@
       "title": "Week 8 Game Film Review!",
       "transcript_source": "whisper"
     },
+    "7d23c250-a429-4034-902e-782c390b3a18": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-23",
+      "guid": "7d23c250-a429-4034-902e-782c390b3a18",
+      "last_checked": "2026-11-23",
+      "pub_date": "2026-11-23",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-11-23-harris-week-11-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 11 Game Film Review",
+      "transcript_source": "whisper"
+    },
     "7d7261d2-39aa-11f1-889a-5fada1c5144c": {
       "expert": "Matt Harmon",
       "first_seen": "2026-08-10",
@@ -2443,8 +2467,8 @@
       "last_checked": "2026-11-19",
       "pub_date": "2026-11-19",
       "show": "Reception Perception: The Show",
-      "staged_path": "raw/transcripts/reception-perception/2026-11-19-rp-makai-malachi-gaining-steam-the-legend-of-parker-washington-coker-conc.md",
-      "status": "fetched",
+      "staged_path": "raw/ingested/reception-perception/2026-11-19-rp-makai-malachi-gaining-steam-the-legend-of-parker-washington-coker-conc.md",
+      "status": "ingested",
       "title": "Makai & Malachi Gaining Steam, The Legend of Parker Washington & Coker Concerns",
       "transcript_source": "whisper"
     },
@@ -2770,6 +2794,18 @@
       "staged_path": "raw/ingested/reception-perception/2026-09-24-rp-rams-need-a-trade-puka-hobbled-giant-problems-packers-offense-needs-a-.md",
       "status": "ingested",
       "title": "Rams NEED a Trade? Puka Hobbled, Giant Problems & Packers Offense Needs a Jolt",
+      "transcript_source": "whisper"
+    },
+    "OYep54TpmiLT1CArN0I59MfZU8yLtEji": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-11-24",
+      "guid": "OYep54TpmiLT1CArN0I59MfZU8yLtEji",
+      "last_checked": "2026-11-24",
+      "pub_date": "2026-11-24",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-11-24-rp-chiefs-are-back-giving-thanks-to-the-real-receivers.md",
+      "status": "ingested",
+      "title": "Chiefs Are BACK + Giving Thanks to the Real Receivers",
       "transcript_source": "whisper"
     },
     "PReLgMMAQKNOU4vDgb9fY4X2WynKyGfq": {
@@ -3115,8 +3151,8 @@
       "last_checked": "2026-11-20",
       "pub_date": "2026-11-20",
       "show": "Harris Fantasy Football Podcast",
-      "staged_path": "raw/transcripts/harris-football/2026-11-20-harris-2026-trade-deadline-special.md",
-      "status": "fetched",
+      "staged_path": "raw/ingested/harris-football/2026-11-20-harris-2026-trade-deadline-special.md",
+      "status": "ingested",
       "title": "2026 Trade Deadline Special",
       "transcript_source": "whisper"
     },
@@ -4759,8 +4795,8 @@
       "last_checked": "2026-11-19",
       "pub_date": "2026-11-19",
       "show": "Harris Fantasy Football Podcast",
-      "staged_path": "raw/transcripts/harris-football/2026-11-19-harris-week-11-lineup-decisions-much-more.md",
-      "status": "fetched",
+      "staged_path": "raw/ingested/harris-football/2026-11-19-harris-week-11-lineup-decisions-much-more.md",
+      "status": "ingested",
       "title": "Week 11 Lineup Decisions & Much More",
       "transcript_source": "whisper"
     },
@@ -7822,6 +7858,18 @@
       "staged_path": "raw/ingested/rsp-cast/2026-11-16-rsp-feel-it-or-fit-111626-with-bob-harris-and-matt-waldman.md",
       "status": "ingested",
       "title": "Feel It or F\u2013It 11.16.26 with Bob Harris and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54689": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-11-24",
+      "guid": "https://mattwaldmanrsp.com/?p=54689",
+      "last_checked": "2026-11-24",
+      "pub_date": "2026-11-23",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-11-23-rsp-feel-it-or-fit-112326-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 11.23.26 with Bob Harris and Matt Waldman",
       "transcript_source": "whisper"
     },
     "lBVG9RPlKrEDgQb54y8GBiUotJw46bNn": {

@@ -693,6 +693,13 @@ Once ingested, each episode also gets a summary page in `wiki/sources/`.
 | 2026-11-16 | [[Matt Waldman]] | Feel It or F**k It 11.16.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-11-16]] |
 | 2026-11-17 | [[Matt Harmon]] | Ja'Marr, JSN, Pickens (and more) were UNLEASHED in Week 10! | [[Reception Perception The Show - 2026-11-17]] |
 | 2026-11-17 | [[Chris Harris]] | Week 11 Waivers & More W10 Game Film | [[Harris Fantasy Football Podcast - 2026-11-17]] |
+| 2026-11-19 | [[Matt Harmon]] | Makai & Malachi Gaining Steam, The Legend of Parker Washington & Coker Concerns | [[Reception Perception The Show - 2026-11-19]] |
+| 2026-11-19 | [[Chris Harris]] | Week 11 Lineup Decisions & Much More | [[Harris Fantasy Football Podcast - 2026-11-19]] |
+| 2026-11-20 | [[Chris Harris]] | 2026 Trade Deadline Special | [[Harris Fantasy Football Podcast - 2026-11-20]] |
+| 2026-11-23 | [[Matt Waldman]] | Feel It or F**k It 11.23.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-11-23]] |
+| 2026-11-23 | [[Chris Harris]] | Week 11 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-23]] |
+| 2026-11-24 | [[Matt Harmon]] | Chiefs Are BACK + Giving Thanks to the Real Receivers | [[Reception Perception The Show - 2026-11-24]] |
+| 2026-11-24 | [[Chris Harris]] | Week 12 Waiver Wire & More W11 Game Film | [[Harris Fantasy Football Podcast - 2026-11-24]] |
 
 <!-- Claude: append a row per ingested episode as you process it:
      | date | expert | episode | summary page |

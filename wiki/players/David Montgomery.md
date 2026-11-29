@@ -51,6 +51,7 @@ whose upside sits with the other back.
 - 2026-10-08 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-08]]): Harris called David Montgomery 'on his last legs' - he 'needs touchdown deodorant' - inside a crowded, unreliable group of RB2 options he's currently rostering. Guest Scott Pianowski (Yahoo Fantasy, not a tracked expert) added a stylistic read: late-career Montgomery can still make a defender miss in the hole, but has no second gear to re-accelerate afterward and gets 'avalanched' by the next defender, unlike [[Rhamondre Stevenson]], who keeps squirting for extra yards in a similar role.
 - 2026-10-13 — According to [[Matt Harmon]] ([[Reception Perception The Show - 2026-10-13]]): referred to as 'Dave Montgomery' set to miss multiple weeks with injury, which Harmon says should open a clearer early-down and passing-down path for Woody Marks if Marks can handle every-down duties, including pass protection. [Redraft (Standard)]
 - 2026-10-13 — According to [[Chris Harris]] ([[Harris Fantasy Football Podcast - 2026-10-13]]): Montgomery was stuffed twice on the ground against Tennessee before exiting with a groin injury that 'sounds like it'll cost him multiple weeks.' Harris expects [[Woody Marks]] to carry a notably bigger workload for Houston over the next couple of games as a result.
+- 2026-11-23 — According to [[Matt Waldman]] ([[Matt Waldman's RSP Cast - 2026-11-23]]) [Dynasty]: Montgomery looked fresh and decisive, pressing the line and making quick first-or-second cuts to find creases, with his trademark closing burst and power intact -- Waldman noted the Texans' line looked a bit better, with the caveat that the opponent was a lesser front. Waldman called him a lock for RB2 fantasy value 'from here on out' even with [[Woody Marks]] sidelined. Prompted by co-host Bob Harris on whether Montgomery or [[Omarion Hampton]] is the better player, Waldman was direct: Montgomery is clearly the better football player, 'in the same way' he still rates [[J.K. Dobbins]] above [[Jonah Coleman]] -- even though usage and offensive context currently favor Hampton and Coleman over Montgomery and Dobbins respectively.
 
 ## Related Concepts
 - [[Pace Control and Movement Intellect]]
@@ -67,3 +68,4 @@ whose upside sits with the other back.
 - [[Clearly Defined Roles vs Do-Everything Personnel]]
 - [[Offensive Line Investment and Skill Player Value]]
 - [[Running Back Workload Myth]]
+- [[Scheme vs Talent]]
