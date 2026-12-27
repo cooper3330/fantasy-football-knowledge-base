@@ -700,6 +700,31 @@ Once ingested, each episode also gets a summary page in `wiki/sources/`.
 | 2026-11-23 | [[Chris Harris]] | Week 11 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-23]] |
 | 2026-11-24 | [[Matt Harmon]] | Chiefs Are BACK + Giving Thanks to the Real Receivers | [[Reception Perception The Show - 2026-11-24]] |
 | 2026-11-24 | [[Chris Harris]] | Week 12 Waiver Wire & More W11 Game Film | [[Harris Fantasy Football Podcast - 2026-11-24]] |
+| 2026-11-30 | [[Chris Harris]] | Week 12 Game Film Review | [[Harris Fantasy Football Podcast - 2026-11-30]] |
+| 2026-11-30 | [[Matt Waldman]] | Feel It or F**k It 11.30.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-11-30]] |
+| 2026-12-01 | [[Matt Harmon]] | Carnell is Cookin', Shedeur SZN & Thanksgiving Feasts | [[Reception Perception The Show - 2026-12-01]] |
+| 2026-12-01 | [[Chris Harris]] | Week 13 Waivers & More W12 Film Review | [[Harris Fantasy Football Podcast - 2026-12-01]] |
+| 2026-12-03 | [[Matt Harmon]] | Coker's Career Day, Malik & Malachi Manifesto & Week 13 Matchups | [[Reception Perception The Show - 2026-12-03]] |
+| 2026-12-03 | [[Chris Harris]] | Week 13 Lineups & Antonio Williams Film Futures | [[Harris Fantasy Football Podcast - 2026-12-03]] |
+| 2026-12-03 | [[Matt Waldman]] | Listener Q&A 12.2.26: Going Deep with Brandon Angelo & Matt Waldman | [[Matt Waldman's RSP Cast - 2026-12-03 (Going Deep Listener Q&A)]] |
+| 2026-12-04 | [[Chris Harris]] | Players Whose Values Go Up In 2027 & Rams v Chiefs! | [[Harris Fantasy Football Podcast - 2026-12-04]] |
+| 2026-12-07 | [[Matt Waldman]] | Feel It or F**k It 12.7.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-12-07]] |
+| 2026-12-07 | [[Chris Harris]] | Week 13 Game Film Review | [[Harris Fantasy Football Podcast - 2026-12-07]] |
+| 2026-12-08 | [[Matt Harmon]] | Mike McDaniel Fooled Us, Shedeur Low-Key NICE & Let's Respect Justin Jefferson | [[Reception Perception The Show - 2026-12-08]] |
+| 2026-12-08 | [[Chris Harris]] | Week 14 Waivers & More W13 Game Film | [[Harris Fantasy Football Podcast - 2026-12-08]] |
+| 2026-12-10 | [[Matt Harmon]] | Mike McCarthy's Cookin', Successful Trades & Week 14 Best/Worst Matchups! | [[Reception Perception The Show - 2026-12-10]] |
+| 2026-12-11 | [[Chris Harris]] | Fantasy Playoff Preview | [[Harris Fantasy Football Podcast - 2026-12-11]] |
+| 2026-12-14 | [[Matt Waldman]] | Feel It or F**k It 12.14.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-12-14]] |
+| 2026-12-14 | [[Chris Harris]] | Week 14 Game Film Review - Chase Brown's Revenge | [[Harris Fantasy Football Podcast - 2026-12-14]] |
+| 2026-12-15 | [[Matt Harmon]] | A Historic Season in Seattle, The Golden Standard & GO CHARGERS, GO! | [[Reception Perception The Show - 2026-12-15]] |
+| 2026-12-15 | [[Chris Harris]] | Week 15 Waiver Wire & More W14 Game Film | [[Harris Fantasy Football Podcast - 2026-12-15]] |
+| 2026-12-17 | [[Matt Harmon]] | Bucky Irving Thoughts, We Love Olave & Week 15 Best/Worst Matchups! | [[Reception Perception The Show - 2026-12-17]] |
+| 2026-12-18 | [[Chris Harris]] | Top 12 Players For 2027 & More! | [[Harris Fantasy Football Podcast - 2026-12-18]] |
+| 2026-12-21 | [[Chris Harris]] | Week 15 Game Film Review | [[Harris Fantasy Football Podcast - 2026-12-21]] |
+| 2026-12-21 | [[Matt Waldman]] | Feel It or F**k It 12.21.26 with Bob Harris and Matt Waldman | [[Matt Waldman's RSP Cast - 2026-12-21]] |
+| 2026-12-22 | [[Matt Harmon]] | Tetairoa Time, Second Year Breakout & Revenge Game | [[Reception Perception The Show - 2026-12-22]] |
+| 2026-12-22 | [[Chris Harris]] | Week 16 Waivers & More W15 Game Film Review | [[Harris Fantasy Football Podcast - 2026-12-22]] |
+| 2026-12-24 | [[Matt Harmon]] | Baby Cardinals Flying, What is Happening to Quarterbacks & Christmas Games | [[Reception Perception The Show - 2026-12-24]] |
 
 <!-- Claude: append a row per ingested episode as you process it:
      | date | expert | episode | summary page |

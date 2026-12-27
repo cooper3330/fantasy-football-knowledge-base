@@ -132,6 +132,18 @@
       "title": "Total Listener Request!",
       "transcript_source": "whisper"
     },
+    "0f104aa7-4f95-4dd3-ad6c-79d644807105": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "0f104aa7-4f95-4dd3-ad6c-79d644807105",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-21",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-21-harris-week-15-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 15 Game Film Review",
+      "transcript_source": "whisper"
+    },
     "0f5c37fb-e627-48fc-89f3-2687e05a3f38": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-04",
@@ -334,6 +346,18 @@
       "staged_path": "raw/ingested/harris-football/2026-04-23-harris-re-drafting-the-2025-rookies-snarkbag.md",
       "status": "ingested",
       "title": "Re-Drafting The 2025 Rookies & Snarkbag!",
+      "transcript_source": "whisper"
+    },
+    "27189100-aaad-492b-9c84-b04c25768983": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "27189100-aaad-492b-9c84-b04c25768983",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-04",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-04-harris-players-whose-values-go-up-in-2027-rams-v-chiefs.md",
+      "status": "ingested",
+      "title": "Players Whose Values Go Up In 2027 & Rams v Chiefs!",
       "transcript_source": "whisper"
     },
     "281d50e6-f2d6-11ef-9566-67ce8c4ccc9e": {
@@ -814,6 +838,18 @@
       "staged_path": "raw/ingested/harris-football/2025-09-30-harris-week-5-waivers-more-w4-game-film.md",
       "status": "ingested",
       "title": "Week 5 Waivers & More W4 Game Film",
+      "transcript_source": "whisper"
+    },
+    "4c98605a-739b-49b4-bafc-a089a8db32ec": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-22",
+      "guid": "4c98605a-739b-49b4-bafc-a089a8db32ec",
+      "last_checked": "2026-12-22",
+      "pub_date": "2026-12-22",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-22-harris-week-16-waivers-more-w15-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 16 Waivers & More W15 Game Film Review",
       "transcript_source": "whisper"
     },
     "4dea5081-86ab-44c3-ba2e-495334de351c": {
@@ -1474,6 +1510,18 @@
       "staged_path": "raw/ingested/reception-perception/2025-09-05-rp-news-early-season-buy-or-sell.md",
       "status": "ingested",
       "title": "News & Early Season Buy or Sell",
+      "transcript_source": "whisper"
+    },
+    "66de3d13-adb9-4c71-accf-0cdbf08db8d9": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "66de3d13-adb9-4c71-accf-0cdbf08db8d9",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-08",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-08-harris-week-14-waivers-more-w13-game-film.md",
+      "status": "ingested",
+      "title": "Week 14 Waivers & More W13 Game Film",
       "transcript_source": "whisper"
     },
     "66f5417a-b3f7-11ef-b76b-1f2fc19cb029": {
@@ -2292,6 +2340,30 @@
       "title": "Emeka Egbuka Film Futures & AJ Brown's Future & Super Bowl Wagers!",
       "transcript_source": "whisper"
     },
+    "7OLv1ucFAkj46toesgEgoX5OtbOWnhsp": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-22",
+      "guid": "7OLv1ucFAkj46toesgEgoX5OtbOWnhsp",
+      "last_checked": "2026-12-22",
+      "pub_date": "2026-12-22",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-22-rp-tetairoa-time-second-year-breakout-revenge-game.md",
+      "status": "ingested",
+      "title": "Tetairoa Time, Second Year Breakout & Revenge Game",
+      "transcript_source": "whisper"
+    },
+    "7RvZpbMahMnGCMXnWFXZvD8qPcIUrNR0": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-21",
+      "guid": "7RvZpbMahMnGCMXnWFXZvD8qPcIUrNR0",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-08",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-08-rp-mike-mcdaniel-fooled-us-shedeur-low-key-nice-lets-respect-justin-jeffe.md",
+      "status": "ingested",
+      "title": "Mike McDaniel Fooled Us, Shedeur Low-Key NICE & Let's Respect Justin Jefferson",
+      "transcript_source": "whisper"
+    },
     "7a5b761e-f302-4731-be36-becf419dbda2": {
       "expert": "Chris Harris",
       "first_seen": "2026-11-13",
@@ -2362,6 +2434,18 @@
       "staged_path": "raw/ingested/harris-football/2026-10-01-harris-putting-together-week-4-lineups.md",
       "status": "ingested",
       "title": "Putting Together Week 4 Lineups",
+      "transcript_source": "whisper"
+    },
+    "7u5XRySOKfufIljdc7XjgnW1sS9NkjSA": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-03",
+      "guid": "7u5XRySOKfufIljdc7XjgnW1sS9NkjSA",
+      "last_checked": "2026-12-03",
+      "pub_date": "2026-12-03",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-03-rp-cokers-career-day-malik-malachi-manifesto-week-13-matchups.md",
+      "status": "ingested",
+      "title": "Coker's Career Day, Malik & Malachi Manifesto & Week 13 Matchups",
       "transcript_source": "whisper"
     },
     "8089f0f5-95bd-49bb-90f0-b8af485e9ca0": {
@@ -2458,6 +2542,18 @@
       "staged_path": "raw/ingested/harris-football/2026-08-27-harris-super-deep-sleepers-for-2026-part-1.md",
       "status": "ingested",
       "title": "Super-Deep Sleepers For 2026 - Part 1",
+      "transcript_source": "whisper"
+    },
+    "896246a8-4ae4-4005-aa2e-104a3651f58f": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-03",
+      "guid": "896246a8-4ae4-4005-aa2e-104a3651f58f",
+      "last_checked": "2026-12-03",
+      "pub_date": "2026-12-03",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-03-harris-week-13-lineups-antonio-williams-film-futures.md",
+      "status": "ingested",
+      "title": "Week 13 Lineups & Antonio Williams Film Futures",
       "transcript_source": "whisper"
     },
     "8IkCE53754gxU7NMMHm3i9S6a1WGQlog": {
@@ -2736,6 +2832,18 @@
       "title": "Do We Believe in These Receivers?",
       "transcript_source": "whisper"
     },
+    "DA56lYJfsiwW7Xuwq4ZKFRRQnX7jWlP6": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-21",
+      "guid": "DA56lYJfsiwW7Xuwq4ZKFRRQnX7jWlP6",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-15",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-15-rp-a-historic-season-in-seattle-the-golden-standard-go-chargers-go.md",
+      "status": "ingested",
+      "title": "A Historic Season in Seattle, The Golden Standard & GO CHARGERS, GO!",
+      "transcript_source": "whisper"
+    },
     "FqYsX1lPJ4gOELXqFDNy3xgXvJU3FxpX": {
       "expert": "Matt Harmon",
       "first_seen": "2026-11-12",
@@ -2746,6 +2854,18 @@
       "staged_path": "raw/ingested/reception-perception/2026-11-12-rp-why-did-the-rams-do-nothing-chiefs-49ers-load-up-and-the-minnesota-sav.md",
       "status": "ingested",
       "title": "Why Did the Rams Do NOTHING?! + Chiefs & 49ers Load Up and the Minnesota Savior",
+      "transcript_source": "whisper"
+    },
+    "HRUuondc90kFD0xaNz3FRfMPHyIScpMO": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-21",
+      "guid": "HRUuondc90kFD0xaNz3FRfMPHyIScpMO",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-17",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-17-rp-bucky-irving-thoughts-we-love-olave-week-15-bestworst-matchups.md",
+      "status": "ingested",
+      "title": "Bucky Irving Thoughts, We Love Olave & Week 15 Best/Worst Matchups!",
       "transcript_source": "whisper"
     },
     "IuzJGe340ljacEwoVNhNizYbBp4DSVsL": {
@@ -3804,6 +3924,18 @@
       "title": "Players We've Already Changed Our Minds On",
       "transcript_source": "whisper"
     },
+    "c1a6ef47-bd80-40c3-b4db-90226fdba84b": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "c1a6ef47-bd80-40c3-b4db-90226fdba84b",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-11",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-11-harris-fantasy-playoff-preview.md",
+      "status": "ingested",
+      "title": "Fantasy Playoff Preview",
+      "transcript_source": "whisper"
+    },
     "c1bb77f2-f05a-11ee-a49d-9beaf26bf9f5": {
       "expert": "Matt Harmon",
       "first_seen": "2026-08-02",
@@ -4246,6 +4378,18 @@
       "staged_path": "raw/ingested/harris-football/2026-09-03-harris-total-request-episode-pound-foolish-is-a-best-seller.md",
       "status": "ingested",
       "title": "Total Request Episode & Pound Foolish Is A Best-Seller!",
+      "transcript_source": "whisper"
+    },
+    "c87a7894-25ef-4215-9a1f-d5aea04246eb": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-11-30",
+      "guid": "c87a7894-25ef-4215-9a1f-d5aea04246eb",
+      "last_checked": "2026-11-30",
+      "pub_date": "2026-11-30",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-11-30-harris-week-12-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 12 Game Film Review",
       "transcript_source": "whisper"
     },
     "c8807d9e-f05a-11ee-a49d-7f066f8f57d0": {
@@ -4764,6 +4908,30 @@
       "title": "Ja'Marr, JSN, Pickens (and more) were UNLEASHED in Week 10!",
       "transcript_source": "whisper"
     },
+    "e10173a9-2afb-4afb-b30d-230ba042f6c0": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-01",
+      "guid": "e10173a9-2afb-4afb-b30d-230ba042f6c0",
+      "last_checked": "2026-12-01",
+      "pub_date": "2026-12-01",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-01-harris-week-13-waivers-more-w12-film-review.md",
+      "status": "ingested",
+      "title": "Week 13 Waivers & More W12 Film Review",
+      "transcript_source": "whisper"
+    },
+    "e1725caa-fbe3-4200-a311-8e9004b2d7d5": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "e1725caa-fbe3-4200-a311-8e9004b2d7d5",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-18",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-18-harris-top-12-players-for-2027-more.md",
+      "status": "ingested",
+      "title": "Top 12 Players For 2027 & More!",
+      "transcript_source": "whisper"
+    },
     "e18b242d-0b6b-46b9-bc15-80e5438090d9": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-10",
@@ -4822,6 +4990,18 @@
       "staged_path": "raw/ingested/harris-football/2026-08-11-harris-swing-players-for-2026.md",
       "status": "ingested",
       "title": "Swing Players For 2026",
+      "transcript_source": "whisper"
+    },
+    "e4d18adf-31b7-4701-8f1c-5dd80b4dae1f": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "e4d18adf-31b7-4701-8f1c-5dd80b4dae1f",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-14",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-14-harris-week-14-game-film-review-chase-browns-revenge.md",
+      "status": "ingested",
+      "title": "Week 14 Game Film Review - Chase Brown's Revenge",
       "transcript_source": "whisper"
     },
     "e6b63dbb-49db-4f35-8a40-f0a3b122581b": {
@@ -4956,6 +5136,18 @@
       "title": "Five Players To Trade For",
       "transcript_source": "whisper"
     },
+    "f657291d-13dd-43c1-a214-9f4b8624e46c": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "f657291d-13dd-43c1-a214-9f4b8624e46c",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-15",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-15-harris-week-15-waiver-wire-more-w14-game-film.md",
+      "status": "ingested",
+      "title": "Week 15 Waiver Wire & More W14 Game Film",
+      "transcript_source": "whisper"
+    },
     "f7b84a06-cbae-4416-b71e-87eeefc87c5b": {
       "expert": "Chris Harris",
       "first_seen": "2026-08-04",
@@ -4990,6 +5182,18 @@
       "staged_path": "raw/ingested/harris-football/2026-09-15-harris-week-2-waivers-more-w1-game-film.md",
       "status": "ingested",
       "title": "Week 2 Waivers & More W1 Game Film",
+      "transcript_source": "whisper"
+    },
+    "fa314294-c1a1-4aee-a36c-9461352b9539": {
+      "expert": "Chris Harris",
+      "first_seen": "2026-12-21",
+      "guid": "fa314294-c1a1-4aee-a36c-9461352b9539",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-07",
+      "show": "Harris Fantasy Football Podcast",
+      "staged_path": "raw/ingested/harris-football/2026-12-07-harris-week-13-game-film-review.md",
+      "status": "ingested",
+      "title": "Week 13 Game Film Review",
       "transcript_source": "whisper"
     },
     "fbfb999b-3109-4096-8c98-f3a244875d30": {
@@ -7872,6 +8076,90 @@
       "title": "Feel It or F\u2013It 11.23.26 with Bob Harris and Matt Waldman",
       "transcript_source": "whisper"
     },
+    "https://mattwaldmanrsp.com/?p=54721": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-12-02",
+      "guid": "https://mattwaldmanrsp.com/?p=54721",
+      "last_checked": "2026-12-02",
+      "pub_date": "2026-11-30",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-11-30-rsp-feel-it-or-fit-113026-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 11.30.26 with Bob Harris and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54728": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-12-21",
+      "guid": "https://mattwaldmanrsp.com/?p=54728",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-03",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-12-03-rsp-listener-qa-12226-going-deep-with-brandon-angelo-matt-waldman.md",
+      "status": "ingested",
+      "title": "Listener Q&A 12.2.26: Going Deep with Brandon Angelo & Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54742": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-12-21",
+      "guid": "https://mattwaldmanrsp.com/?p=54742",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-07",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-12-07-rsp-feel-it-or-fit-12726-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 12.7.26 with Bob Harris and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54788": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-12-21",
+      "guid": "https://mattwaldmanrsp.com/?p=54788",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-14",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-12-14-rsp-feel-it-or-fit-121426-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 12.14.26 with Bob Harris and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "https://mattwaldmanrsp.com/?p=54827": {
+      "expert": "Matt Waldman",
+      "first_seen": "2026-12-23",
+      "guid": "https://mattwaldmanrsp.com/?p=54827",
+      "last_checked": "2026-12-23",
+      "pub_date": "2026-12-21",
+      "show": "Matt Waldman's RSP Cast",
+      "staged_path": "raw/ingested/rsp-cast/2026-12-21-rsp-feel-it-or-fit-122126-with-bob-harris-and-matt-waldman.md",
+      "status": "ingested",
+      "title": "Feel It or F\u2013It 12.21.26 with Bob Harris and Matt Waldman",
+      "transcript_source": "whisper"
+    },
+    "jpoSNCTa57sCThAeIfPtOuYcEGN75TEX": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-01",
+      "guid": "jpoSNCTa57sCThAeIfPtOuYcEGN75TEX",
+      "last_checked": "2026-12-01",
+      "pub_date": "2026-12-01",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-01-rp-carnell-is-cookin-shedeur-szn-thanksgiving-feasts.md",
+      "status": "ingested",
+      "title": "Carnell is Cookin', Shedeur SZN & Thanksgiving Feasts",
+      "transcript_source": "whisper"
+    },
+    "koD8KcUR6GWkMCLOGjXpvXQoAL2dxzBt": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-24",
+      "guid": "koD8KcUR6GWkMCLOGjXpvXQoAL2dxzBt",
+      "last_checked": "2026-12-24",
+      "pub_date": "2026-12-24",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-24-rp-baby-cardinals-flying-what-is-happening-to-quarterbacks-christmas-game.md",
+      "status": "ingested",
+      "title": "Baby Cardinals Flying, What is Happening to Quarterbacks & Christmas Games",
+      "transcript_source": "whisper"
+    },
     "lBVG9RPlKrEDgQb54y8GBiUotJw46bNn": {
       "expert": "Matt Harmon",
       "first_seen": "2026-08-19",
@@ -7954,6 +8242,18 @@
       "staged_path": "raw/ingested/reception-perception/2026-10-08-rp-the-falcons-are-flying-the-eagles-are-not-carnell-tate-szn.md",
       "status": "ingested",
       "title": "The Falcons Are Flying, The Eagles Are Not + Carnell Tate SZN??",
+      "transcript_source": "whisper"
+    },
+    "qgiwi4zfh5Buazbto910d0wShumKnbMD": {
+      "expert": "Matt Harmon",
+      "first_seen": "2026-12-21",
+      "guid": "qgiwi4zfh5Buazbto910d0wShumKnbMD",
+      "last_checked": "2026-12-21",
+      "pub_date": "2026-12-10",
+      "show": "Reception Perception: The Show",
+      "staged_path": "raw/ingested/reception-perception/2026-12-10-rp-mike-mccarthys-cookin-successful-trades-week-14-bestworst-matchups.md",
+      "status": "ingested",
+      "title": "Mike McCarthy's Cookin', Successful Trades & Week 14 Best/Worst Matchups!",
       "transcript_source": "whisper"
     },
     "rXSSHIjqWQcnW1tVXjfJrN8mkvcS9RoO": {
